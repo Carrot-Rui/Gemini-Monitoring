@@ -1,0 +1,20 @@
+{
+  "星穗_心瞳整合版.mp4": {
+    "frames": 4352,
+    "pts_step_24000": 1000,
+    "aac_sha256": "b59a7b36cc144d6eb7c57be55e4138d35f326aa006aa76c4f314d1c7f22d4125",
+    "bytes": 623233386,
+    "sha256": "9f9c5fca396e6d1dc6d597c5be3344e68b2b47414ff64696d6bfabf45295892e",
+    "width": 1920,
+    "height": 1080
+  },
+  "星穗_同步对照.mp4": {
+    "frames": 4352,
+    "pts_step_24000": 1000,
+    "aac_sha256": "b59a7b36cc144d6eb7c57be55e4138d35f326aa006aa76c4f314d1c7f22d4125",
+    "bytes": 654142846,
+    "sha256": "4a0b3b2362c410461420697537f96519db2d3c7ba5e2c32d0e8c2a9f44b20bdf",
+    "width": 3840,
+    "height": 1080
+  }
+}

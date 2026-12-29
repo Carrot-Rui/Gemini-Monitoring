@@ -1,0 +1,5542 @@
+[
+ {
+  "id": 1,
+  "chapter": "门镜",
+  "title": "门内 · 暗场",
+  "first": 1,
+  "last": 68,
+  "mid": 34,
+  "samples": [
+   34
+  ],
+  "poses": [
+   {
+    "first": 1,
+    "last": 68,
+    "pose": "空镜或图形",
+    "fx": "保留原镜长",
+    "art": ""
+   }
+  ],
+  "updated": false,
+  "revision": "",
+  "revised": [],
+  "note": ""
+ },
+ {
+  "id": 2,
+  "chapter": "门镜",
+  "title": "门镜 · 远",
+  "first": 69,
+  "last": 79,
+  "mid": 74,
+  "samples": [
+   74
+  ],
+  "poses": [
+   {
+    "first": 69,
+    "last": 79,
+    "pose": "敲门前停顿",
+    "fx": "失焦，跳切放大",
+    "art": "wait.png"
+   }
+  ],
+  "updated": false,
+  "revision": "",
+  "revised": [],
+  "note": ""
+ },
+ {
+  "id": 3,
+  "chapter": "门镜",
+  "title": "门镜 · 中",
+  "first": 80,
+  "last": 90,
+  "mid": 85,
+  "samples": [
+   85
+  ],
+  "poses": [
+   {
+    "first": 80,
+    "last": 90,
+    "pose": "敲门前停顿",
+    "fx": "失焦，跳切放大",
+    "art": "wait.png"
+   }
+  ],
+  "updated": false,
+  "revision": "",
+  "revised": [],
+  "note": ""
+ },
+ {
+  "id": 4,
+  "chapter": "门镜",
+  "title": "敲门 · 第一次",
+  "first": 91,
+  "last": 146,
+  "mid": 118,
+  "samples": [
+   91,
+   118,
+   146
+  ],
+  "poses": [
+   {
+    "first": 91,
+    "last": 146,
+    "pose": "敲门前停顿",
+    "fx": "固定原画",
+    "art": "wait.png"
+   }
+  ],
+  "updated": false,
+  "revision": "",
+  "revised": [],
+  "note": ""
+ },
+ {
+  "id": 5,
+  "chapter": "门镜",
+  "title": "停顿",
+  "first": 147,
+  "last": 149,
+  "mid": 148,
+  "samples": [
+   148
+  ],
+  "poses": [
+   {
+    "first": 147,
+    "last": 149,
+    "pose": "空镜或图形",
+    "fx": "保留原镜长",
+    "art": ""
+   }
+  ],
+  "updated": false,
+  "revision": "",
+  "revised": [],
+  "note": ""
+ },
+ {
+  "id": 6,
+  "chapter": "门镜",
+  "title": "门外 · 错视",
+  "first": 150,
+  "last": 159,
+  "mid": 154,
+  "samples": [
+   154
+  ],
+  "poses": [
+   {
+    "first": 150,
+    "last": 159,
+    "pose": "侧身窥视",
+    "fx": "单张人物加信号干扰",
+    "art": "passing.png"
+   }
+  ],
+  "updated": false,
+  "revision": "",
+  "revised": [],
+  "note": ""
+ },
+ {
+  "id": 7,
+  "chapter": "门镜",
+  "title": "停顿",
+  "first": 160,
+  "last": 163,
+  "mid": 161,
+  "samples": [
+   161
+  ],
+  "poses": [
+   {
+    "first": 160,
+    "last": 163,
+    "pose": "空镜或图形",
+    "fx": "保留原镜长",
+    "art": ""
+   }
+  ],
+  "updated": false,
+  "revision": "",
+  "revised": [],
+  "note": ""
+ },
+ {
+  "id": 8,
+  "chapter": "门镜",
+  "title": "敲门 · 波纹渐起",
+  "first": 164,
+  "last": 267,
+  "mid": 215,
+  "samples": [
+   164,
+   192,
+   215,
+   240,
+   267
+  ],
+  "poses": [
+   {
+    "first": 164,
+    "last": 267,
+    "pose": "敲门时微笑",
+    "fx": "固定原画",
+    "art": "smile.png"
+   }
+  ],
+  "updated": false,
+  "revision": "",
+  "revised": [],
+  "note": ""
+ },
+ {
+  "id": 9,
+  "chapter": "门镜",
+  "title": "抱臂 · 彩环",
+  "first": 268,
+  "last": 352,
+  "mid": 310,
+  "samples": [
+   310
+  ],
+  "poses": [
+   {
+    "first": 268,
+    "last": 352,
+    "pose": "正面抱臂",
+    "fx": "固定原画",
+    "art": "teasePair.png"
+   }
+  ],
+  "updated": false,
+  "revision": "",
+  "revised": [],
+  "note": ""
+ },
+ {
+  "id": 10,
+  "chapter": "门镜",
+  "title": "侧头 · 漫画对白",
+  "first": 353,
+  "last": 373,
+  "mid": 363,
+  "samples": [
+   363
+  ],
+  "poses": [
+   {
+    "first": 353,
+    "last": 373,
+    "pose": "歪头笑",
+    "fx": "固定原画",
+    "art": "teasePair.png"
+   }
+  ],
+  "updated": false,
+  "revision": "",
+  "revised": [],
+  "note": ""
+ },
+ {
+  "id": 11,
+  "chapter": "门镜",
+  "title": "敲门 · 水光",
+  "first": 374,
+  "last": 448,
+  "mid": 424,
+  "samples": [
+   374,
+   375,
+   388,
+   399,
+   411,
+   424,
+   436,
+   448
+  ],
+  "poses": [
+   {
+    "first": 374,
+    "last": 448,
+    "pose": "屈指握拳敲门",
+    "fx": "门镜水光与环绕字",
+    "art": "knock.png"
+   }
+  ],
+  "updated": true,
+  "revision": "敲门",
+  "revised": [
+   374,
+   448
+  ],
+  "note": "留意拳面朝向门板的角度，以及手腕和袖口的衔接。"
+ },
+ {
+  "id": 12,
+  "chapter": "门镜",
+  "title": "休止",
+  "first": 449,
+  "last": 458,
+  "mid": 453,
+  "samples": [
+   453
+  ],
+  "poses": [
+   {
+    "first": 449,
+    "last": 458,
+    "pose": "空镜或图形",
+    "fx": "保留原镜长",
+    "art": ""
+   }
+  ],
+  "updated": false,
+  "revision": "",
+  "revised": [],
+  "note": ""
+ },
+ {
+  "id": 13,
+  "chapter": "监视器",
+  "title": "监视器 · 起烟",
+  "first": 459,
+  "last": 499,
+  "mid": 479,
+  "samples": [
+   459,
+   479,
+   482,
+   499
+  ],
+  "poses": [
+   {
+    "first": 459,
+    "last": 499,
+    "pose": "监视器回放",
+    "fx": "回放只用新角色",
+    "art": ""
+   }
+  ],
+  "updated": false,
+  "revision": "",
+  "revised": [],
+  "note": ""
+ },
+ {
+  "id": 14,
+  "chapter": "监视器",
+  "title": "监视器 · 云形片名",
+  "first": 500,
+  "last": 585,
+  "mid": 542,
+  "samples": [
+   500,
+   542,
+   576,
+   585
+  ],
+  "poses": [
+   {
+    "first": 500,
+    "last": 585,
+    "pose": "监视器回放",
+    "fx": "回放只用新角色",
+    "art": ""
+   }
+  ],
+  "updated": false,
+  "revision": "",
+  "revised": [],
+  "note": ""
+ },
+ {
+  "id": 15,
+  "chapter": "监视器",
+  "title": "窗口叠印",
+  "first": 586,
+  "last": 608,
+  "mid": 597,
+  "samples": [
+   586,
+   596,
+   597,
+   604,
+   607,
+   608
+  ],
+  "poses": [
+   {
+    "first": 586,
+    "last": 606,
+    "pose": "监视器回放",
+    "fx": "回放只用新角色",
+    "art": ""
+   },
+   {
+    "first": 607,
+    "last": 608,
+    "pose": "空镜或图形",
+    "fx": "回放只用新角色",
+    "art": ""
+   }
+  ],
+  "updated": false,
+  "revision": "",
+  "revised": [],
+  "note": ""
+ },
+ {
+  "id": 16,
+  "chapter": "监视器",
+  "title": "双眼标识",
+  "first": 609,
+  "last": 622,
+  "mid": 615,
+  "samples": [
+   615
+  ],
+  "poses": [
+   {
+    "first": 609,
+    "last": 622,
+    "pose": "空镜或图形",
+    "fx": "保留原镜长",
+    "art": ""
+   }
+  ],
+  "updated": false,
+  "revision": "",
+  "revised": [],
+  "note": ""
+ },
+ {
+  "id": 17,
+  "chapter": "监视器",
+  "title": "拍点留黑",
+  "first": 623,
+  "last": 635,
+  "mid": 629,
+  "samples": [
+   629
+  ],
+  "poses": [
+   {
+    "first": 623,
+    "last": 635,
+    "pose": "空镜或图形",
+    "fx": "保留原镜长",
+    "art": ""
+   }
+  ],
+  "updated": false,
+  "revision": "",
+  "revised": [],
+  "note": ""
+ },
+ {
+  "id": 18,
+  "chapter": "来电",
+  "title": "来电 · 伸出手机",
+  "first": 636,
+  "last": 659,
+  "mid": 647,
+  "samples": [
+   636,
+   647,
+   659
+  ],
+  "poses": [
+   {
+    "first": 636,
+    "last": 659,
+    "pose": "手机斜举到颌下",
+    "fx": "固定原画",
+    "art": "phoneA.png"
+   }
+  ],
+  "updated": false,
+  "revision": "",
+  "revised": [],
+  "note": ""
+ },
+ {
+  "id": 19,
+  "chapter": "来电",
+  "title": "抱臂 · 眼泪",
+  "first": 660,
+  "last": 699,
+  "mid": 679,
+  "samples": [
+   679
+  ],
+  "poses": [
+   {
+    "first": 660,
+    "last": 699,
+    "pose": "抱臂轻笑",
+    "fx": "固定原画",
+    "art": "teasePair.png"
+   }
+  ],
+  "updated": false,
+  "revision": "",
+  "revised": [],
+  "note": ""
+ },
+ {
+  "id": 20,
+  "chapter": "来电",
+  "title": "耳语 · 转场",
+  "first": 700,
+  "last": 723,
+  "mid": 711,
+  "samples": [
+   700,
+   703,
+   711,
+   713,
+   720,
+   722
+  ],
+  "poses": [
+   {
+    "first": 700,
+    "last": 701,
+    "pose": "抱臂轻笑",
+    "fx": "斜向甩镜",
+    "art": "teasePair.png"
+   },
+   {
+    "first": 702,
+    "last": 704,
+    "pose": "侧耳低语",
+    "fx": "斜向甩镜",
+    "art": "whisper.png"
+   },
+   {
+    "first": 705,
+    "last": 721,
+    "pose": "侧耳低语",
+    "fx": "固定原画",
+    "art": "whisper.png"
+   },
+   {
+    "first": 722,
+    "last": 723,
+    "pose": "侧耳低语",
+    "fx": "斜向甩镜",
+    "art": "whisper.png"
+   }
+  ],
+  "updated": false,
+  "revision": "",
+  "revised": [],
+  "note": ""
+ },
+ {
+  "id": 21,
+  "chapter": "来电",
+  "title": "来电 · 环绕",
+  "first": 724,
+  "last": 799,
+  "mid": 761,
+  "samples": [
+   724,
+   726,
+   761,
+   762,
+   799
+  ],
+  "poses": [
+   {
+    "first": 724,
+    "last": 725,
+    "pose": "颌下举手机",
+    "fx": "斜向甩镜",
+    "art": "phoneA.png"
+   },
+   {
+    "first": 726,
+    "last": 799,
+    "pose": "颌下举手机",
+    "fx": "固定原画",
+    "art": "phoneA.png"
+   }
+  ],
+  "updated": false,
+  "revision": "",
+  "revised": [],
+  "note": ""
+ },
+ {
+  "id": 22,
+  "chapter": "来电",
+  "title": "来电 · 波纹加速",
+  "first": 800,
+  "last": 905,
+  "mid": 852,
+  "samples": [
+   800,
+   852,
+   905
+  ],
+  "poses": [
+   {
+    "first": 800,
+    "last": 905,
+    "pose": "颌下举手机",
+    "fx": "固定原画",
+    "art": "phoneA.png"
+   }
+  ],
+  "updated": false,
+  "revision": "",
+  "revised": [],
+  "note": ""
+ },
+ {
+  "id": 23,
+  "chapter": "来电",
+  "title": "俯身 · 电光",
+  "first": 906,
+  "last": 932,
+  "mid": 919,
+  "samples": [
+   918,
+   919,
+   932
+  ],
+  "poses": [
+   {
+    "first": 906,
+    "last": 931,
+    "pose": "俯身行礼",
+    "fx": "固定原画",
+    "art": "cuePair.png"
+   },
+   {
+    "first": 932,
+    "last": 932,
+    "pose": "俯身行礼",
+    "fx": "径向变焦模糊",
+    "art": "cuePair.png"
+   }
+  ],
+  "updated": false,
+  "revision": "",
+  "revised": [],
+  "note": ""
+ },
+ {
+  "id": 24,
+  "chapter": "来电",
+  "title": "侧脸 · CRT",
+  "first": 933,
+  "last": 963,
+  "mid": 948,
+  "samples": [
+   933,
+   934,
+   937,
+   943,
+   947,
+   948,
+   961,
+   962,
+   963
+  ],
+  "poses": [
+   {
+    "first": 933,
+    "last": 933,
+    "pose": "俯身行礼",
+    "fx": "径向变焦模糊",
+    "art": "cuePair.png"
+   },
+   {
+    "first": 934,
+    "last": 935,
+    "pose": "监视器 · 侧脸笑",
+    "fx": "径向变焦模糊",
+    "art": "reachLaugh.png"
+   },
+   {
+    "first": 936,
+    "last": 959,
+    "pose": "监视器 · 侧脸笑",
+    "fx": "屏幕边角 · 录像读数",
+    "art": "reachLaugh.png"
+   },
+   {
+    "first": 960,
+    "last": 962,
+    "pose": "监视器 · 侧脸笑",
+    "fx": "径向变焦模糊",
+    "art": "reachLaugh.png"
+   },
+   {
+    "first": 963,
+    "last": 963,
+    "pose": "回头 · 侧身",
+    "fx": "径向变焦模糊",
+    "art": "cuePair.png"
+   }
+  ],
+  "updated": false,
+  "revision": "",
+  "revised": [],
+  "note": ""
+ },
+ {
+  "id": 25,
+  "chapter": "来电",
+  "title": "转身 · 靠近",
+  "first": 964,
+  "last": 984,
+  "mid": 974,
+  "samples": [
+   964,
+   966,
+   967,
+   970,
+   973,
+   974,
+   976,
+   979,
+   981,
+   982,
+   983
+  ],
+  "poses": [
+   {
+    "first": 964,
+    "last": 965,
+    "pose": "回头 · 侧身",
+    "fx": "径向变焦模糊",
+    "art": "cuePair.png"
+   },
+   {
+    "first": 966,
+    "last": 968,
+    "pose": "回头 · 闭眼",
+    "fx": "固定原画",
+    "art": "turnB.png"
+   },
+   {
+    "first": 969,
+    "last": 971,
+    "pose": "回头 · 睁眼",
+    "fx": "固定原画",
+    "art": "turnB.png"
+   },
+   {
+    "first": 972,
+    "last": 974,
+    "pose": "回头 · 转肩",
+    "fx": "固定原画",
+    "art": "turnC.png"
+   },
+   {
+    "first": 975,
+    "last": 977,
+    "pose": "回头 · 面向门镜",
+    "fx": "固定原画",
+    "art": "turnC.png"
+   },
+   {
+    "first": 978,
+    "last": 980,
+    "pose": "回头 · 歪头靠近",
+    "fx": "固定原画",
+    "art": "turnD.png"
+   },
+   {
+    "first": 981,
+    "last": 982,
+    "pose": "错肩靠近",
+    "fx": "固定原画",
+    "art": "angle.png"
+   },
+   {
+    "first": 983,
+    "last": 984,
+    "pose": "贴门准备",
+    "fx": "固定原画",
+    "art": "angle.png"
+   }
+  ],
+  "updated": false,
+  "revision": "",
+  "revised": [],
+  "note": ""
+ },
+ {
+  "id": 26,
+  "chapter": "星瞳 Ⅰ",
+  "title": "瞳孔 · 烟团破开",
+  "first": 985,
+  "last": 1004,
+  "mid": 994,
+  "samples": [
+   985,
+   986,
+   987,
+   988,
+   989,
+   990,
+   991,
+   992,
+   993,
+   994,
+   995,
+   996,
+   997,
+   998,
+   999,
+   1000,
+   1001,
+   1002,
+   1003,
+   1004
+  ],
+  "poses": [
+   {
+    "first": 985,
+    "last": 1004,
+    "pose": "普通瞳孔 · 02 · 持续开口",
+    "fx": "侧倾贴镜 · 烟团转场",
+    "art": "侧倾02.png"
+   }
+  ],
+  "updated": true,
+  "revision": "普通瞳孔 · 持续开口",
+  "revised": [
+   985,
+   1004
+  ],
+  "note": "普通红瞳沿用侧倾 02 的开口表情，全段保持同一口型。"
+ },
+ {
+  "id": 27,
+  "chapter": "星瞳 Ⅰ",
+  "title": "星瞳 · 第一回旋",
+  "first": 1005,
+  "last": 1094,
+  "mid": 1049,
+  "samples": [
+   1005,
+   1008,
+   1010,
+   1015,
+   1016,
+   1017,
+   1019,
+   1020,
+   1023,
+   1028,
+   1029,
+   1032,
+   1033,
+   1036,
+   1038,
+   1040,
+   1041,
+   1049,
+   1050,
+   1060,
+   1061,
+   1063,
+   1067,
+   1072,
+   1074,
+   1077,
+   1080,
+   1084,
+   1085,
+   1088,
+   1091,
+   1094
+  ],
+  "poses": [
+   {
+    "first": 1005,
+    "last": 1094,
+    "pose": "普通瞳孔 · 02 · 持续开口",
+    "fx": "侧倾贴镜，前景独立运动",
+    "art": "侧倾02.png"
+   }
+  ],
+  "updated": true,
+  "revision": "普通瞳孔 · 持续开口",
+  "revised": [
+   1005,
+   1094
+  ],
+  "note": "普通红瞳沿用侧倾 02 的开口表情，全段保持同一口型。"
+ },
+ {
+  "id": 28,
+  "chapter": "星瞳 Ⅰ",
+  "title": "星瞳 · 放大字",
+  "first": 1095,
+  "last": 1185,
+  "mid": 1140,
+  "samples": [
+   1095,
+   1096,
+   1099,
+   1101,
+   1104,
+   1105,
+   1108,
+   1110,
+   1114,
+   1115,
+   1117,
+   1125,
+   1134,
+   1135,
+   1138,
+   1140,
+   1142,
+   1147,
+   1149,
+   1152,
+   1154,
+   1158,
+   1159,
+   1162,
+   1165,
+   1170,
+   1172,
+   1175,
+   1177,
+   1180,
+   1181,
+   1184,
+   1185
+  ],
+  "poses": [
+   {
+    "first": 1095,
+    "last": 1185,
+    "pose": "普通瞳孔 · 02 · 持续开口",
+    "fx": "侧倾贴镜，前景独立运动",
+    "art": "侧倾02.png"
+   }
+  ],
+  "updated": true,
+  "revision": "普通瞳孔 · 持续开口",
+  "revised": [
+   1095,
+   1185
+  ],
+  "note": "普通红瞳沿用侧倾 02 的开口表情，全段保持同一口型。"
+ },
+ {
+  "id": 29,
+  "chapter": "星瞳 Ⅰ",
+  "title": "星瞳 · 涡旋字",
+  "first": 1186,
+  "last": 1276,
+  "mid": 1231,
+  "samples": [
+   1186,
+   1190,
+   1196,
+   1198,
+   1201,
+   1204,
+   1209,
+   1211,
+   1214,
+   1218,
+   1223,
+   1224,
+   1227,
+   1231,
+   1234,
+   1242,
+   1243,
+   1246,
+   1250,
+   1255,
+   1257,
+   1260,
+   1261,
+   1264,
+   1265,
+   1268,
+   1272,
+   1276
+  ],
+  "poses": [
+   {
+    "first": 1186,
+    "last": 1276,
+    "pose": "普通瞳孔 · 02 · 持续开口",
+    "fx": "侧倾贴镜，前景独立运动",
+    "art": "侧倾02.png"
+   }
+  ],
+  "updated": true,
+  "revision": "普通瞳孔 · 持续开口",
+  "revised": [
+   1186,
+   1276
+  ],
+  "note": "普通红瞳沿用侧倾 02 的开口表情，全段保持同一口型。"
+ },
+ {
+  "id": 30,
+  "chapter": "星瞳 Ⅰ",
+  "title": "空拍",
+  "first": 1277,
+  "last": 1286,
+  "mid": 1281,
+  "samples": [
+   1281
+  ],
+  "poses": [
+   {
+    "first": 1277,
+    "last": 1286,
+    "pose": "空镜或图形",
+    "fx": "保留原镜长",
+    "art": ""
+   }
+  ],
+  "updated": false,
+  "revision": "",
+  "revised": [],
+  "note": ""
+ },
+ {
+  "id": 31,
+  "chapter": "四方",
+  "title": "左 · 喊话",
+  "first": 1287,
+  "last": 1291,
+  "mid": 1289,
+  "samples": [
+   1289
+  ],
+  "poses": [
+   {
+    "first": 1287,
+    "last": 1291,
+    "pose": "左侧掩口",
+    "fx": "固定原画",
+    "art": "callPair.png"
+   }
+  ],
+  "updated": false,
+  "revision": "",
+  "revised": [],
+  "note": ""
+ },
+ {
+  "id": 32,
+  "chapter": "四方",
+  "title": "切黑",
+  "first": 1292,
+  "last": 1292,
+  "mid": 1292,
+  "samples": [
+   1292
+  ],
+  "poses": [
+   {
+    "first": 1292,
+    "last": 1292,
+    "pose": "空镜或图形",
+    "fx": "保留原镜长",
+    "art": ""
+   }
+  ],
+  "updated": false,
+  "revision": "",
+  "revised": [],
+  "note": ""
+ },
+ {
+  "id": 33,
+  "chapter": "四方",
+  "title": "右 · 喊话",
+  "first": 1293,
+  "last": 1297,
+  "mid": 1295,
+  "samples": [
+   1295
+  ],
+  "poses": [
+   {
+    "first": 1293,
+    "last": 1297,
+    "pose": "右侧低语",
+    "fx": "固定原画",
+    "art": "callPair.png"
+   }
+  ],
+  "updated": false,
+  "revision": "",
+  "revised": [],
+  "note": ""
+ },
+ {
+  "id": 34,
+  "chapter": "四方",
+  "title": "切黑",
+  "first": 1298,
+  "last": 1298,
+  "mid": 1298,
+  "samples": [
+   1298
+  ],
+  "poses": [
+   {
+    "first": 1298,
+    "last": 1298,
+    "pose": "空镜或图形",
+    "fx": "保留原镜长",
+    "art": ""
+   }
+  ],
+  "updated": false,
+  "revision": "",
+  "revised": [],
+  "note": ""
+ },
+ {
+  "id": 35,
+  "chapter": "四方",
+  "title": "左 · 回望",
+  "first": 1299,
+  "last": 1303,
+  "mid": 1301,
+  "samples": [
+   1301
+  ],
+  "poses": [
+   {
+    "first": 1299,
+    "last": 1303,
+    "pose": "手指近下巴",
+    "fx": "固定原画",
+    "art": "responsePair.png"
+   }
+  ],
+  "updated": false,
+  "revision": "",
+  "revised": [],
+  "note": ""
+ },
+ {
+  "id": 36,
+  "chapter": "四方",
+  "title": "切黑",
+  "first": 1304,
+  "last": 1305,
+  "mid": 1304,
+  "samples": [
+   1304
+  ],
+  "poses": [
+   {
+    "first": 1304,
+    "last": 1305,
+    "pose": "空镜或图形",
+    "fx": "保留原镜长",
+    "art": ""
+   }
+  ],
+  "updated": false,
+  "revision": "",
+  "revised": [],
+  "note": ""
+ },
+ {
+  "id": 37,
+  "chapter": "四方",
+  "title": "右 · 合手",
+  "first": 1306,
+  "last": 1308,
+  "mid": 1307,
+  "samples": [
+   1307
+  ],
+  "poses": [
+   {
+    "first": 1306,
+    "last": 1308,
+    "pose": "合掌微笑",
+    "fx": "固定原画",
+    "art": "responsePair.png"
+   }
+  ],
+  "updated": false,
+  "revision": "",
+  "revised": [],
+  "note": ""
+ },
+ {
+  "id": 38,
+  "chapter": "四方",
+  "title": "切黑",
+  "first": 1309,
+  "last": 1309,
+  "mid": 1309,
+  "samples": [
+   1309
+  ],
+  "poses": [
+   {
+    "first": 1309,
+    "last": 1309,
+    "pose": "空镜或图形",
+    "fx": "保留原镜长",
+    "art": ""
+   }
+  ],
+  "updated": false,
+  "revision": "",
+  "revised": [],
+  "note": ""
+ },
+ {
+  "id": 39,
+  "chapter": "四方",
+  "title": "转身",
+  "first": 1310,
+  "last": 1316,
+  "mid": 1313,
+  "samples": [
+   1313
+  ],
+  "poses": [
+   {
+    "first": 1310,
+    "last": 1316,
+    "pose": "回头 · 侧身",
+    "fx": "固定原画",
+    "art": "cuePair.png"
+   }
+  ],
+  "updated": false,
+  "revision": "",
+  "revised": [],
+  "note": ""
+ },
+ {
+  "id": 40,
+  "chapter": "四方",
+  "title": "切黑",
+  "first": 1317,
+  "last": 1317,
+  "mid": 1317,
+  "samples": [
+   1317
+  ],
+  "poses": [
+   {
+    "first": 1317,
+    "last": 1317,
+    "pose": "空镜或图形",
+    "fx": "保留原镜长",
+    "art": ""
+   }
+  ],
+  "updated": false,
+  "revision": "",
+  "revised": [],
+  "note": ""
+ },
+ {
+  "id": 41,
+  "chapter": "四方",
+  "title": "逼近门镜",
+  "first": 1318,
+  "last": 1330,
+  "mid": 1324,
+  "samples": [
+   1319,
+   1322,
+   1324,
+   1325,
+   1327,
+   1329
+  ],
+  "poses": [
+   {
+    "first": 1318,
+    "last": 1320,
+    "pose": "回头 · 转肩",
+    "fx": "固定原画",
+    "art": "turnC.png"
+   },
+   {
+    "first": 1321,
+    "last": 1323,
+    "pose": "回头 · 面向门镜",
+    "fx": "固定原画",
+    "art": "turnC.png"
+   },
+   {
+    "first": 1324,
+    "last": 1326,
+    "pose": "回头 · 歪头靠近",
+    "fx": "固定原画",
+    "art": "turnD.png"
+   },
+   {
+    "first": 1327,
+    "last": 1328,
+    "pose": "错肩靠近",
+    "fx": "固定原画",
+    "art": "angle.png"
+   },
+   {
+    "first": 1329,
+    "last": 1330,
+    "pose": "贴门准备",
+    "fx": "固定原画",
+    "art": "angle.png"
+   }
+  ],
+  "updated": false,
+  "revision": "",
+  "revised": [],
+  "note": ""
+ },
+ {
+  "id": 42,
+  "chapter": "星瞳 Ⅱ",
+  "title": "瞳孔 · 再次破开",
+  "first": 1331,
+  "last": 1350,
+  "mid": 1340,
+  "samples": [
+   1331,
+   1332,
+   1333,
+   1334,
+   1335,
+   1336,
+   1337,
+   1338,
+   1339,
+   1340,
+   1341,
+   1342,
+   1343,
+   1344,
+   1345,
+   1346,
+   1347,
+   1348,
+   1349,
+   1350
+  ],
+  "poses": [
+   {
+    "first": 1331,
+    "last": 1350,
+    "pose": "普通瞳孔 · 02 · 持续开口",
+    "fx": "侧倾贴镜 · 烟团转场",
+    "art": "侧倾02.png"
+   }
+  ],
+  "updated": true,
+  "revision": "普通瞳孔 · 持续开口",
+  "revised": [
+   1331,
+   1350
+  ],
+  "note": "普通红瞳沿用侧倾 02 的开口表情，全段保持同一口型。"
+ },
+ {
+  "id": 43,
+  "chapter": "星瞳 Ⅱ",
+  "title": "星瞳 · 再现",
+  "first": 1351,
+  "last": 1426,
+  "mid": 1388,
+  "samples": [
+   1351,
+   1357,
+   1364,
+   1365,
+   1367,
+   1369,
+   1370,
+   1373,
+   1376,
+   1377,
+   1378,
+   1380,
+   1381,
+   1382,
+   1385,
+   1387,
+   1388,
+   1390,
+   1398,
+   1407,
+   1409,
+   1412,
+   1416,
+   1422,
+   1423,
+   1426
+  ],
+  "poses": [
+   {
+    "first": 1351,
+    "last": 1426,
+    "pose": "普通瞳孔 · 02 · 持续开口",
+    "fx": "侧倾贴镜，前景独立运动",
+    "art": "侧倾02.png"
+   }
+  ],
+  "updated": true,
+  "revision": "普通瞳孔 · 持续开口",
+  "revised": [
+   1351,
+   1426
+  ],
+  "note": "普通红瞳沿用侧倾 02 的开口表情，全段保持同一口型。"
+ },
+ {
+  "id": 44,
+  "chapter": "星瞳 Ⅱ",
+  "title": "星瞳 · 桃红字",
+  "first": 1427,
+  "last": 1516,
+  "mid": 1471,
+  "samples": [
+   1427,
+   1429,
+   1433,
+   1435,
+   1438,
+   1440,
+   1444,
+   1445,
+   1448,
+   1450,
+   1453,
+   1455,
+   1458,
+   1461,
+   1465,
+   1466,
+   1469,
+   1471,
+   1476,
+   1484,
+   1485,
+   1487,
+   1490,
+   1494,
+   1495,
+   1498,
+   1501,
+   1506,
+   1508,
+   1511,
+   1513,
+   1516
+  ],
+  "poses": [
+   {
+    "first": 1427,
+    "last": 1516,
+    "pose": "普通瞳孔 · 02 · 持续开口",
+    "fx": "侧倾贴镜，前景独立运动",
+    "art": "侧倾02.png"
+   }
+  ],
+  "updated": true,
+  "revision": "普通瞳孔 · 持续开口",
+  "revised": [
+   1427,
+   1516
+  ],
+  "note": "普通红瞳沿用侧倾 02 的开口表情，全段保持同一口型。"
+ },
+ {
+  "id": 45,
+  "chapter": "星瞳 Ⅱ",
+  "title": "星瞳 · 星芒",
+  "first": 1517,
+  "last": 1626,
+  "mid": 1571,
+  "samples": [
+   1517,
+   1520,
+   1524,
+   1525,
+   1528,
+   1533,
+   1539,
+   1540,
+   1543,
+   1550,
+   1559,
+   1561,
+   1564,
+   1568,
+   1571,
+   1573,
+   1574,
+   1576,
+   1586,
+   1597,
+   1598,
+   1601,
+   1602,
+   1605,
+   1607,
+   1610,
+   1612,
+   1615,
+   1616,
+   1619,
+   1622,
+   1626
+  ],
+  "poses": [
+   {
+    "first": 1517,
+    "last": 1626,
+    "pose": "普通瞳孔 · 02 · 持续开口",
+    "fx": "侧倾贴镜，前景独立运动",
+    "art": "侧倾02.png"
+   }
+  ],
+  "updated": true,
+  "revision": "普通瞳孔 · 持续开口",
+  "revised": [
+   1517,
+   1626
+  ],
+  "note": "普通红瞳沿用侧倾 02 的开口表情，全段保持同一口型。"
+ },
+ {
+  "id": 46,
+  "chapter": "星瞳 Ⅱ",
+  "title": "空拍",
+  "first": 1627,
+  "last": 1637,
+  "mid": 1632,
+  "samples": [
+   1632
+  ],
+  "poses": [
+   {
+    "first": 1627,
+    "last": 1637,
+    "pose": "空镜或图形",
+    "fx": "保留原镜长",
+    "art": ""
+   }
+  ],
+  "updated": false,
+  "revision": "",
+  "revised": [],
+  "note": ""
+ },
+ {
+  "id": 47,
+  "chapter": "星瞳 Ⅱ",
+  "title": "左 · 喊话",
+  "first": 1638,
+  "last": 1641,
+  "mid": 1639,
+  "samples": [
+   1639
+  ],
+  "poses": [
+   {
+    "first": 1638,
+    "last": 1641,
+    "pose": "左侧掩口",
+    "fx": "固定原画",
+    "art": "callPair.png"
+   }
+  ],
+  "updated": false,
+  "revision": "",
+  "revised": [],
+  "note": ""
+ },
+ {
+  "id": 48,
+  "chapter": "星瞳 Ⅱ",
+  "title": "切黑",
+  "first": 1642,
+  "last": 1642,
+  "mid": 1642,
+  "samples": [
+   1642
+  ],
+  "poses": [
+   {
+    "first": 1642,
+    "last": 1642,
+    "pose": "空镜或图形",
+    "fx": "保留原镜长",
+    "art": ""
+   }
+  ],
+  "updated": false,
+  "revision": "",
+  "revised": [],
+  "note": ""
+ },
+ {
+  "id": 49,
+  "chapter": "星瞳 Ⅱ",
+  "title": "右 · 喊话",
+  "first": 1643,
+  "last": 1646,
+  "mid": 1644,
+  "samples": [
+   1644
+  ],
+  "poses": [
+   {
+    "first": 1643,
+    "last": 1646,
+    "pose": "右侧低语",
+    "fx": "固定原画",
+    "art": "callPair.png"
+   }
+  ],
+  "updated": false,
+  "revision": "",
+  "revised": [],
+  "note": ""
+ },
+ {
+  "id": 50,
+  "chapter": "星瞳 Ⅱ",
+  "title": "切黑",
+  "first": 1647,
+  "last": 1647,
+  "mid": 1647,
+  "samples": [
+   1647
+  ],
+  "poses": [
+   {
+    "first": 1647,
+    "last": 1647,
+    "pose": "空镜或图形",
+    "fx": "保留原镜长",
+    "art": ""
+   }
+  ],
+  "updated": false,
+  "revision": "",
+  "revised": [],
+  "note": ""
+ },
+ {
+  "id": 51,
+  "chapter": "星瞳 Ⅱ",
+  "title": "左 · 回望",
+  "first": 1648,
+  "last": 1651,
+  "mid": 1649,
+  "samples": [
+   1649
+  ],
+  "poses": [
+   {
+    "first": 1648,
+    "last": 1651,
+    "pose": "手指近下巴",
+    "fx": "固定原画",
+    "art": "responsePair.png"
+   }
+  ],
+  "updated": false,
+  "revision": "",
+  "revised": [],
+  "note": ""
+ },
+ {
+  "id": 52,
+  "chapter": "星瞳 Ⅱ",
+  "title": "切黑",
+  "first": 1652,
+  "last": 1653,
+  "mid": 1652,
+  "samples": [
+   1652
+  ],
+  "poses": [
+   {
+    "first": 1652,
+    "last": 1653,
+    "pose": "空镜或图形",
+    "fx": "保留原镜长",
+    "art": ""
+   }
+  ],
+  "updated": false,
+  "revision": "",
+  "revised": [],
+  "note": ""
+ },
+ {
+  "id": 53,
+  "chapter": "星瞳 Ⅱ",
+  "title": "右 · 合手",
+  "first": 1654,
+  "last": 1656,
+  "mid": 1655,
+  "samples": [
+   1655
+  ],
+  "poses": [
+   {
+    "first": 1654,
+    "last": 1656,
+    "pose": "合掌微笑",
+    "fx": "固定原画",
+    "art": "responsePair.png"
+   }
+  ],
+  "updated": false,
+  "revision": "",
+  "revised": [],
+  "note": ""
+ },
+ {
+  "id": 54,
+  "chapter": "星瞳 Ⅱ",
+  "title": "切黑",
+  "first": 1657,
+  "last": 1657,
+  "mid": 1657,
+  "samples": [
+   1657
+  ],
+  "poses": [
+   {
+    "first": 1657,
+    "last": 1657,
+    "pose": "空镜或图形",
+    "fx": "保留原镜长",
+    "art": ""
+   }
+  ],
+  "updated": false,
+  "revision": "",
+  "revised": [],
+  "note": ""
+ },
+ {
+  "id": 55,
+  "chapter": "星瞳 Ⅱ",
+  "title": "手机与对白",
+  "first": 1658,
+  "last": 1671,
+  "mid": 1664,
+  "samples": [
+   1658,
+   1664,
+   1671
+  ],
+  "poses": [
+   {
+    "first": 1658,
+    "last": 1671,
+    "pose": "手机斜举到颌下",
+    "fx": "固定原画",
+    "art": "phoneA.png"
+   }
+  ],
+  "updated": false,
+  "revision": "",
+  "revised": [],
+  "note": ""
+ },
+ {
+  "id": 56,
+  "chapter": "星瞳 Ⅱ",
+  "title": "休止",
+  "first": 1672,
+  "last": 1682,
+  "mid": 1677,
+  "samples": [
+   1677
+  ],
+  "poses": [
+   {
+    "first": 1672,
+    "last": 1682,
+    "pose": "空镜或图形",
+    "fx": "保留原镜长",
+    "art": ""
+   }
+  ],
+  "updated": false,
+  "revision": "",
+  "revised": [],
+  "note": ""
+ },
+ {
+  "id": 57,
+  "chapter": "反向凝视",
+  "title": "俯身 · 近眼",
+  "first": 1683,
+  "last": 1756,
+  "mid": 1719,
+  "samples": [
+   1683,
+   1691,
+   1697,
+   1700,
+   1705,
+   1712,
+   1716,
+   1719,
+   1726,
+   1729,
+   1734,
+   1736,
+   1741,
+   1746,
+   1749,
+   1750,
+   1753,
+   1756
+  ],
+  "poses": [
+   {
+    "first": 1683,
+    "last": 1749,
+    "pose": "俯身靠近门镜",
+    "fx": "腰线固定，肩颈与脸同步前倾",
+    "art": "leanIn.png"
+   },
+   {
+    "first": 1750,
+    "last": 1756,
+    "pose": "俯身 · 近眼",
+    "fx": "由近眼推进至虹膜",
+    "art": "leanIn.png"
+   }
+  ],
+  "updated": true,
+  "revision": "俯身推进",
+  "revised": [
+   1683,
+   1756
+  ],
+  "note": "从腰线向上看，肩膀、颈部和脸一同靠近门镜，最后切入虹膜。"
+ },
+ {
+  "id": 58,
+  "chapter": "反向凝视",
+  "title": "虹膜 · 门的倒影",
+  "first": 1757,
+  "last": 1832,
+  "mid": 1794,
+  "samples": [
+   1757,
+   1772,
+   1787,
+   1794,
+   1800,
+   1802,
+   1817,
+   1832
+  ],
+  "poses": [
+   {
+    "first": 1757,
+    "last": 1832,
+    "pose": "探身 · 腰线固定",
+    "fx": "瞳孔细节与门的倒影",
+    "art": "lookHead.png"
+   }
+  ],
+  "updated": false,
+  "revision": "",
+  "revised": [],
+  "note": ""
+ },
+ {
+  "id": 59,
+  "chapter": "反向凝视",
+  "title": "过曝闪帧",
+  "first": 1833,
+  "last": 1833,
+  "mid": 1833,
+  "samples": [
+   1833
+  ],
+  "poses": [
+   {
+    "first": 1833,
+    "last": 1833,
+    "pose": "空镜或图形",
+    "fx": "保留原镜长",
+    "art": ""
+   }
+  ],
+  "updated": false,
+  "revision": "",
+  "revised": [],
+  "note": ""
+ },
+ {
+  "id": 60,
+  "chapter": "反向凝视",
+  "title": "反打 · 门内录像",
+  "first": 1834,
+  "last": 1857,
+  "mid": 1845,
+  "samples": [
+   1845
+  ],
+  "poses": [
+   {
+    "first": 1834,
+    "last": 1857,
+    "pose": "空镜或图形",
+    "fx": "保留原镜长",
+    "art": ""
+   }
+  ],
+  "updated": false,
+  "revision": "",
+  "revised": [],
+  "note": ""
+ },
+ {
+  "id": 61,
+  "chapter": "反向凝视",
+  "title": "过曝闪帧",
+  "first": 1858,
+  "last": 1858,
+  "mid": 1858,
+  "samples": [
+   1858
+  ],
+  "poses": [
+   {
+    "first": 1858,
+    "last": 1858,
+    "pose": "空镜或图形",
+    "fx": "保留原镜长",
+    "art": ""
+   }
+  ],
+  "updated": false,
+  "revision": "",
+  "revised": [],
+  "note": ""
+ },
+ {
+  "id": 62,
+  "chapter": "反向凝视",
+  "title": "门板 · 悬字",
+  "first": 1859,
+  "last": 1925,
+  "mid": 1892,
+  "samples": [
+   1859,
+   1892,
+   1925
+  ],
+  "poses": [
+   {
+    "first": 1859,
+    "last": 1925,
+    "pose": "空镜或图形",
+    "fx": "保留原镜长",
+    "art": ""
+   }
+  ],
+  "updated": false,
+  "revision": "",
+  "revised": [],
+  "note": ""
+ },
+ {
+  "id": 63,
+  "chapter": "反向凝视",
+  "title": "套层门镜 · 推近",
+  "first": 1926,
+  "last": 2008,
+  "mid": 1967,
+  "samples": [
+   1926,
+   1967,
+   2008
+  ],
+  "poses": [
+   {
+    "first": 1926,
+    "last": 2008,
+    "pose": "空镜或图形",
+    "fx": "保留原镜长",
+    "art": ""
+   }
+  ],
+  "updated": false,
+  "revision": "",
+  "revised": [],
+  "note": ""
+ },
+ {
+  "id": 64,
+  "chapter": "反向凝视",
+  "title": "全黑",
+  "first": 2009,
+  "last": 2030,
+  "mid": 2019,
+  "samples": [
+   2019
+  ],
+  "poses": [
+   {
+    "first": 2009,
+    "last": 2030,
+    "pose": "空镜或图形",
+    "fx": "保留原镜长",
+    "art": ""
+   }
+  ],
+  "updated": false,
+  "revision": "",
+  "revised": [],
+  "note": ""
+ },
+ {
+  "id": 65,
+  "chapter": "门外",
+  "title": "触须 · 第一次",
+  "first": 2031,
+  "last": 2053,
+  "mid": 2042,
+  "samples": [
+   2031,
+   2042,
+   2053
+  ],
+  "poses": [
+   {
+    "first": 2031,
+    "last": 2053,
+    "pose": "颌下举手机 · 心瞳",
+    "fx": "固定原画",
+    "art": "phoneB.png"
+   }
+  ],
+  "updated": false,
+  "revision": "",
+  "revised": [],
+  "note": ""
+ },
+ {
+  "id": 66,
+  "chapter": "门外",
+  "title": "背影 · 信号中断",
+  "first": 2054,
+  "last": 2070,
+  "mid": 2062,
+  "samples": [
+   2062
+  ],
+  "poses": [
+   {
+    "first": 2054,
+    "last": 2070,
+    "pose": "背对镜头靠栏杆",
+    "fx": "单张人物加信号干扰",
+    "art": "away.png"
+   }
+  ],
+  "updated": false,
+  "revision": "",
+  "revised": [],
+  "note": ""
+ },
+ {
+  "id": 67,
+  "chapter": "门外",
+  "title": "触须与对白",
+  "first": 2071,
+  "last": 2117,
+  "mid": 2094,
+  "samples": [
+   2071,
+   2085,
+   2089,
+   2094,
+   2117
+  ],
+  "poses": [
+   {
+    "first": 2071,
+    "last": 2117,
+    "pose": "颌下举手机 · 心瞳",
+    "fx": "固定原画",
+    "art": "phoneB.png"
+   }
+  ],
+  "updated": false,
+  "revision": "",
+  "revised": [],
+  "note": ""
+ },
+ {
+  "id": 68,
+  "chapter": "门外",
+  "title": "收在心口 · 心形飞散",
+  "first": 2118,
+  "last": 2184,
+  "mid": 2151,
+  "samples": [
+   2118,
+   2122,
+   2126,
+   2130,
+   2131,
+   2134,
+   2136,
+   2137,
+   2144,
+   2146,
+   2150,
+   2151,
+   2157,
+   2162,
+   2168,
+   2170,
+   2184
+  ],
+  "poses": [
+   {
+    "first": 2118,
+    "last": 2184,
+    "pose": "双手回收到心口",
+    "fx": "双手贴在心口，小心形从指缝散开",
+    "art": "clasp.png"
+   }
+  ],
+  "updated": false,
+  "revision": "",
+  "revised": [],
+  "note": ""
+ },
+ {
+  "id": 69,
+  "chapter": "门外",
+  "title": "色移 · 瞳孔阵列",
+  "first": 2185,
+  "last": 2268,
+  "mid": 2226,
+  "samples": [
+   2185,
+   2201,
+   2218,
+   2226,
+   2234,
+   2251,
+   2268
+  ],
+  "poses": [
+   {
+    "first": 2185,
+    "last": 2268,
+    "pose": "颌下举手机 · 心瞳",
+    "fx": "手机机位向前推进",
+    "art": "phoneB.png"
+   }
+  ],
+  "updated": false,
+  "revision": "",
+  "revised": [],
+  "note": ""
+ },
+ {
+  "id": 70,
+  "chapter": "门外",
+  "title": "门外 · 对话",
+  "first": 2269,
+  "last": 2295,
+  "mid": 2282,
+  "samples": [
+   2282
+  ],
+  "poses": [
+   {
+    "first": 2269,
+    "last": 2295,
+    "pose": "门边举手机",
+    "fx": "单张人物加信号干扰",
+    "art": "passing.png"
+   }
+  ],
+  "updated": false,
+  "revision": "",
+  "revised": [],
+  "note": ""
+ },
+ {
+  "id": 71,
+  "chapter": "门外",
+  "title": "色移 · 推近",
+  "first": 2296,
+  "last": 2326,
+  "mid": 2311,
+  "samples": [
+   2296,
+   2302,
+   2308,
+   2311,
+   2314,
+   2320,
+   2321,
+   2324,
+   2326
+  ],
+  "poses": [
+   {
+    "first": 2296,
+    "last": 2320,
+    "pose": "颌下举手机 · 心瞳",
+    "fx": "手机机位向前推进",
+    "art": "phoneB.png"
+   },
+   {
+    "first": 2321,
+    "last": 2322,
+    "pose": "颌下举手机 · 心瞳",
+    "fx": "纵向拖影",
+    "art": "phoneB.png"
+   },
+   {
+    "first": 2323,
+    "last": 2326,
+    "pose": "空镜或图形",
+    "fx": "纵向拖影",
+    "art": ""
+   }
+  ],
+  "updated": false,
+  "revision": "",
+  "revised": [],
+  "note": ""
+ },
+ {
+  "id": 72,
+  "chapter": "反转",
+  "title": "俯视 · 抬头",
+  "first": 2327,
+  "last": 2360,
+  "mid": 2343,
+  "samples": [
+   2327,
+   2328,
+   2338,
+   2343,
+   2346,
+   2351,
+   2353,
+   2355,
+   2357,
+   2359,
+   2360
+  ],
+  "poses": [
+   {
+    "first": 2327,
+    "last": 2350,
+    "pose": "俯拍蹲姿托脸",
+    "fx": "俯视 · 门镜弧面与脚下暗影",
+    "art": "huddle.png"
+   },
+   {
+    "first": 2351,
+    "last": 2352,
+    "pose": "低头",
+    "fx": "俯视 · 门镜弧面与脚下暗影",
+    "art": "huddleDown.png"
+   },
+   {
+    "first": 2353,
+    "last": 2354,
+    "pose": "俯身",
+    "fx": "俯视 · 门镜弧面与脚下暗影",
+    "art": "rising.png"
+   },
+   {
+    "first": 2355,
+    "last": 2356,
+    "pose": "起身一",
+    "fx": "俯视 · 门镜弧面与脚下暗影",
+    "art": "rising.png"
+   },
+   {
+    "first": 2357,
+    "last": 2358,
+    "pose": "起身二",
+    "fx": "俯视 · 门镜弧面与脚下暗影",
+    "art": "rising.png"
+   },
+   {
+    "first": 2359,
+    "last": 2360,
+    "pose": "起身三",
+    "fx": "俯视 · 门镜弧面与脚下暗影",
+    "art": "stand.png"
+   }
+  ],
+  "updated": false,
+  "revision": "",
+  "revised": [],
+  "note": ""
+ },
+ {
+  "id": 73,
+  "chapter": "反转",
+  "title": "负片 · 张开双臂",
+  "first": 2361,
+  "last": 2372,
+  "mid": 2366,
+  "samples": [
+   2361,
+   2362,
+   2363,
+   2364,
+   2365,
+   2366,
+   2367,
+   2368,
+   2369,
+   2370,
+   2371,
+   2372
+  ],
+  "poses": [
+   {
+    "first": 2361,
+    "last": 2362,
+    "pose": "起身四",
+    "fx": "起身换姿 · 逐帧变色",
+    "art": "stand.png"
+   },
+   {
+    "first": 2363,
+    "last": 2364,
+    "pose": "两手收至腰际",
+    "fx": "起身换姿 · 逐帧变色",
+    "art": "raise.png"
+   },
+   {
+    "first": 2365,
+    "last": 2366,
+    "pose": "抬肘",
+    "fx": "起身换姿 · 逐帧变色",
+    "art": "stand.png"
+   },
+   {
+    "first": 2367,
+    "last": 2368,
+    "pose": "举掌",
+    "fx": "起身换姿 · 逐帧变色",
+    "art": "press.png"
+   },
+   {
+    "first": 2369,
+    "last": 2370,
+    "pose": "张开双臂",
+    "fx": "起身换姿 · 逐帧变色",
+    "art": "wide.png"
+   },
+   {
+    "first": 2371,
+    "last": 2372,
+    "pose": "笑着贴近门镜",
+    "fx": "起身换姿 · 逐帧变色",
+    "art": "openArms.png"
+   }
+  ],
+  "updated": false,
+  "revision": "",
+  "revised": [],
+  "note": ""
+ },
+ {
+  "id": 74,
+  "chapter": "心形瞳孔",
+  "title": "彩虹 · 穿越",
+  "first": 2373,
+  "last": 2393,
+  "mid": 2383,
+  "samples": [
+   2373,
+   2374,
+   2375,
+   2376,
+   2377,
+   2378,
+   2379,
+   2380,
+   2381,
+   2382,
+   2383,
+   2384,
+   2385,
+   2386,
+   2387,
+   2388,
+   2389,
+   2390,
+   2391,
+   2392,
+   2393
+  ],
+  "poses": [
+   {
+    "first": 2373,
+    "last": 2393,
+    "pose": "A · 侧倾心瞳",
+    "fx": "彩虹过渡与烟团",
+    "art": "A_侧倾.png"
+   }
+  ],
+  "updated": true,
+  "revision": "心形瞳孔 · 侧倾",
+  "revised": [
+   2373,
+   2393
+  ],
+  "note": "从彩虹和烟团间切入心瞳特写。下一镜从第 2394 帧开始。"
+ },
+ {
+  "id": 75,
+  "chapter": "心形瞳孔",
+  "title": "心形瞳孔 · 彩带",
+  "first": 2394,
+  "last": 2475,
+  "mid": 2434,
+  "samples": [
+   2394,
+   2395,
+   2404,
+   2414,
+   2417,
+   2423,
+   2429,
+   2432,
+   2433,
+   2434,
+   2435,
+   2444,
+   2449,
+   2455,
+   2459,
+   2460,
+   2463,
+   2473,
+   2475
+  ],
+  "poses": [
+   {
+    "first": 2394,
+    "last": 2475,
+    "pose": "A · 侧倾心瞳",
+    "fx": "人物定格，星芒与彩带掠过",
+    "art": "A_侧倾.png"
+   }
+  ],
+  "updated": true,
+  "revision": "心形瞳孔 · 侧倾",
+  "revised": [
+   2394,
+   2475
+  ],
+  "note": "沿用选定的 A 侧倾原画。对照第 2417 帧与第 2434 帧，近眼和嘴角保持原位，星芒与彩带从脸前掠过。"
+ },
+ {
+  "id": 76,
+  "chapter": "心形瞳孔",
+  "title": "心形瞳孔 · 字浪",
+  "first": 2476,
+  "last": 2576,
+  "mid": 2526,
+  "samples": [
+   2476,
+   2493,
+   2509,
+   2526,
+   2543,
+   2565,
+   2569,
+   2576
+  ],
+  "poses": [
+   {
+    "first": 2476,
+    "last": 2576,
+    "pose": "A · 侧倾心瞳",
+    "fx": "彩带与旋转字浪",
+    "art": "A_侧倾.png"
+   }
+  ],
+  "updated": true,
+  "revision": "心形瞳孔 · 侧倾",
+  "revised": [
+   2476,
+   2576
+  ],
+  "note": "沿用心瞳侧倾角度。注意旋转字从脸侧经过的位置，以及画面进入断拍的时机。"
+ },
+ {
+  "id": 77,
+  "chapter": "心形瞳孔",
+  "title": "断拍",
+  "first": 2577,
+  "last": 2580,
+  "mid": 2578,
+  "samples": [
+   2578
+  ],
+  "poses": [
+   {
+    "first": 2577,
+    "last": 2580,
+    "pose": "空镜或图形",
+    "fx": "保留原镜长",
+    "art": ""
+   }
+  ],
+  "updated": false,
+  "revision": "",
+  "revised": [],
+  "note": ""
+ },
+ {
+  "id": 78,
+  "chapter": "心形瞳孔",
+  "title": "手势 · 噤声",
+  "first": 2581,
+  "last": 2597,
+  "mid": 2589,
+  "samples": [
+   2587,
+   2589
+  ],
+  "poses": [
+   {
+    "first": 2581,
+    "last": 2597,
+    "pose": "食指示意安静",
+    "fx": "噤声 · 波纹穿过肩背",
+    "art": "quiet.png"
+   }
+  ],
+  "updated": false,
+  "revision": "",
+  "revised": [],
+  "note": ""
+ },
+ {
+  "id": 79,
+  "chapter": "心形瞳孔",
+  "title": "断拍",
+  "first": 2598,
+  "last": 2601,
+  "mid": 2599,
+  "samples": [
+   2599
+  ],
+  "poses": [
+   {
+    "first": 2598,
+    "last": 2601,
+    "pose": "空镜或图形",
+    "fx": "保留原镜长",
+    "art": ""
+   }
+  ],
+  "updated": false,
+  "revision": "",
+  "revised": [],
+  "note": ""
+ },
+ {
+  "id": 80,
+  "chapter": "心形瞳孔",
+  "title": "心形瞳孔 · 回转",
+  "first": 2602,
+  "last": 2674,
+  "mid": 2638,
+  "samples": [
+   2602,
+   2611,
+   2630,
+   2638,
+   2650,
+   2674
+  ],
+  "poses": [
+   {
+    "first": 2602,
+    "last": 2674,
+    "pose": "A · 侧倾心瞳",
+    "fx": "彩带与旋转文字",
+    "art": "A_侧倾.png"
+   }
+  ],
+  "updated": true,
+  "revision": "心形瞳孔 · 侧倾",
+  "revised": [
+   2602,
+   2674
+  ],
+  "note": "噤声镜头结束后，彩带与字绘再次围绕近眼回转。"
+ },
+ {
+  "id": 81,
+  "chapter": "心形瞳孔",
+  "title": "空拍",
+  "first": 2675,
+  "last": 2683,
+  "mid": 2679,
+  "samples": [
+   2679
+  ],
+  "poses": [
+   {
+    "first": 2675,
+    "last": 2683,
+    "pose": "空镜或图形",
+    "fx": "保留原镜长",
+    "art": ""
+   }
+  ],
+  "updated": false,
+  "revision": "",
+  "revised": [],
+  "note": ""
+ },
+ {
+  "id": 82,
+  "chapter": "重影",
+  "title": "彩环 · 四方",
+  "first": 2684,
+  "last": 2703,
+  "mid": 2693,
+  "samples": [
+   2686,
+   2691,
+   2693,
+   2696,
+   2701
+  ],
+  "poses": [
+   {
+    "first": 2684,
+    "last": 2688,
+    "pose": "左侧掩口",
+    "fx": "固定原画",
+    "art": "callPair.png"
+   },
+   {
+    "first": 2689,
+    "last": 2693,
+    "pose": "右侧低语",
+    "fx": "固定原画",
+    "art": "callPair.png"
+   },
+   {
+    "first": 2694,
+    "last": 2699,
+    "pose": "手指近下巴",
+    "fx": "固定原画",
+    "art": "responsePair.png"
+   },
+   {
+    "first": 2700,
+    "last": 2703,
+    "pose": "合掌微笑",
+    "fx": "固定原画",
+    "art": "responsePair.png"
+   }
+  ],
+  "updated": false,
+  "revision": "",
+  "revised": [],
+  "note": ""
+ },
+ {
+  "id": 83,
+  "chapter": "重影",
+  "title": "四重分身",
+  "first": 2704,
+  "last": 2716,
+  "mid": 2710,
+  "samples": [
+   2704,
+   2710,
+   2716
+  ],
+  "poses": [
+   {
+    "first": 2704,
+    "last": 2716,
+    "pose": "四人同框 · 独立四轨",
+    "fx": "固定原画",
+    "art": ""
+   }
+  ],
+  "updated": false,
+  "revision": "",
+  "revised": [],
+  "note": ""
+ },
+ {
+  "id": 84,
+  "chapter": "重影",
+  "title": "休止",
+  "first": 2717,
+  "last": 2727,
+  "mid": 2722,
+  "samples": [
+   2722
+  ],
+  "poses": [
+   {
+    "first": 2717,
+    "last": 2727,
+    "pose": "空镜或图形",
+    "fx": "保留原镜长",
+    "art": ""
+   }
+  ],
+  "updated": false,
+  "revision": "",
+  "revised": [],
+  "note": ""
+ },
+ {
+  "id": 85,
+  "chapter": "花束",
+  "title": "花束 · 右侧来信",
+  "first": 2728,
+  "last": 2818,
+  "mid": 2773,
+  "samples": [
+   2728,
+   2773,
+   2818
+  ],
+  "poses": [
+   {
+    "first": 2728,
+    "last": 2818,
+    "pose": "头纱与捧花",
+    "fx": "花瓣与卡片分层",
+    "art": "veil.png"
+   }
+  ],
+  "updated": false,
+  "revision": "",
+  "revised": [],
+  "note": ""
+ },
+ {
+  "id": 86,
+  "chapter": "花束",
+  "title": "花束 · 第二页",
+  "first": 2819,
+  "last": 2891,
+  "mid": 2855,
+  "samples": [
+   2819,
+   2855,
+   2891
+  ],
+  "poses": [
+   {
+    "first": 2819,
+    "last": 2891,
+    "pose": "头纱与捧花",
+    "fx": "花瓣与卡片分层",
+    "art": "veil.png"
+   }
+  ],
+  "updated": false,
+  "revision": "",
+  "revised": [],
+  "note": ""
+ },
+ {
+  "id": 87,
+  "chapter": "花束",
+  "title": "花束 · 左侧来信",
+  "first": 2892,
+  "last": 2961,
+  "mid": 2926,
+  "samples": [
+   2892,
+   2926,
+   2961
+  ],
+  "poses": [
+   {
+    "first": 2892,
+    "last": 2961,
+    "pose": "头纱与捧花",
+    "fx": "花瓣与卡片分层",
+    "art": "veil.png"
+   }
+  ],
+  "updated": false,
+  "revision": "",
+  "revised": [],
+  "note": ""
+ },
+ {
+  "id": 88,
+  "chapter": "花束",
+  "title": "花束 · 双页翻转",
+  "first": 2962,
+  "last": 3055,
+  "mid": 3008,
+  "samples": [
+   2962,
+   3008,
+   3055
+  ],
+  "poses": [
+   {
+    "first": 2962,
+    "last": 3055,
+    "pose": "头纱与捧花",
+    "fx": "花瓣与卡片分层",
+    "art": "veil.png"
+   }
+  ],
+  "updated": false,
+  "revision": "",
+  "revised": [],
+  "note": ""
+ },
+ {
+  "id": 89,
+  "chapter": "花束",
+  "title": "花束 · 白光浸入",
+  "first": 3056,
+  "last": 3130,
+  "mid": 3093,
+  "samples": [
+   3056,
+   3070,
+   3085,
+   3093,
+   3099,
+   3100,
+   3115,
+   3130
+  ],
+  "poses": [
+   {
+    "first": 3056,
+    "last": 3130,
+    "pose": "头纱与捧花",
+    "fx": "花瓣与卡片分层",
+    "art": "veil.png"
+   }
+  ],
+  "updated": false,
+  "revision": "",
+  "revised": [],
+  "note": ""
+ },
+ {
+  "id": 90,
+  "chapter": "花束",
+  "title": "过曝 · 留白",
+  "first": 3131,
+  "last": 3164,
+  "mid": 3147,
+  "samples": [
+   3147
+  ],
+  "poses": [
+   {
+    "first": 3131,
+    "last": 3164,
+    "pose": "空镜或图形",
+    "fx": "保留原镜长",
+    "art": ""
+   }
+  ],
+  "updated": false,
+  "revision": "",
+  "revised": [],
+  "note": ""
+ },
+ {
+  "id": 91,
+  "chapter": "空廊",
+  "title": "楼道 · 横摇",
+  "first": 3165,
+  "last": 3232,
+  "mid": 3198,
+  "samples": [
+   3165,
+   3198,
+   3232
+  ],
+  "poses": [
+   {
+    "first": 3165,
+    "last": 3232,
+    "pose": "空镜或图形",
+    "fx": "走廊横移，四周受门镜遮挡",
+    "art": ""
+   }
+  ],
+  "updated": false,
+  "revision": "",
+  "revised": [],
+  "note": ""
+ },
+ {
+  "id": 92,
+  "chapter": "空廊",
+  "title": "楼道 · 掠影",
+  "first": 3233,
+  "last": 3318,
+  "mid": 3275,
+  "samples": [
+   3233,
+   3236,
+   3237,
+   3240,
+   3261,
+   3275,
+   3284,
+   3285,
+   3303,
+   3318
+  ],
+  "poses": [
+   {
+    "first": 3233,
+    "last": 3241,
+    "pose": "右侧倚栏",
+    "fx": "走廊横移，四周受门镜遮挡",
+    "art": "away.png"
+   },
+   {
+    "first": 3242,
+    "last": 3281,
+    "pose": "空镜或图形",
+    "fx": "走廊横移，四周受门镜遮挡",
+    "art": ""
+   },
+   {
+    "first": 3282,
+    "last": 3287,
+    "pose": "侧身窥视",
+    "fx": "走廊横移，四周受门镜遮挡",
+    "art": "passing.png"
+   },
+   {
+    "first": 3288,
+    "last": 3318,
+    "pose": "空镜或图形",
+    "fx": "走廊横移，四周受门镜遮挡",
+    "art": ""
+   }
+  ],
+  "updated": false,
+  "revision": "",
+  "revised": [],
+  "note": ""
+ },
+ {
+  "id": 93,
+  "chapter": "空廊",
+  "title": "楼道 · 远处背影",
+  "first": 3319,
+  "last": 3377,
+  "mid": 3348,
+  "samples": [
+   3319,
+   3321,
+   3325,
+   3329,
+   3330,
+   3332,
+   3336,
+   3342,
+   3348,
+   3353,
+   3356,
+   3365,
+   3377
+  ],
+  "poses": [
+   {
+    "first": 3319,
+    "last": 3323,
+    "pose": "空镜或图形",
+    "fx": "走廊横移，四周受门镜遮挡",
+    "art": ""
+   },
+   {
+    "first": 3324,
+    "last": 3335,
+    "pose": "走廊远端背影",
+    "fx": "走廊横移，四周受门镜遮挡",
+    "art": "away.png"
+   },
+   {
+    "first": 3336,
+    "last": 3377,
+    "pose": "空镜或图形",
+    "fx": "走廊横移，四周受门镜遮挡",
+    "art": ""
+   }
+  ],
+  "updated": false,
+  "revision": "",
+  "revised": [],
+  "note": ""
+ },
+ {
+  "id": 94,
+  "chapter": "空廊",
+  "title": "楼道 · 静止",
+  "first": 3378,
+  "last": 3426,
+  "mid": 3402,
+  "samples": [
+   3378,
+   3402,
+   3426
+  ],
+  "poses": [
+   {
+    "first": 3378,
+    "last": 3426,
+    "pose": "空镜或图形",
+    "fx": "走廊横移，四周受门镜遮挡",
+    "art": ""
+   }
+  ],
+  "updated": false,
+  "revision": "",
+  "revised": [],
+  "note": ""
+ },
+ {
+  "id": 95,
+  "chapter": "空廊",
+  "title": "楼道 · 低头",
+  "first": 3427,
+  "last": 3468,
+  "mid": 3447,
+  "samples": [
+   3427,
+   3428,
+   3435,
+   3443,
+   3447,
+   3449,
+   3451,
+   3453,
+   3459,
+   3468
+  ],
+  "poses": [
+   {
+    "first": 3427,
+    "last": 3429,
+    "pose": "空镜或图形",
+    "fx": "走廊横移，四周受门镜遮挡",
+    "art": ""
+   },
+   {
+    "first": 3430,
+    "last": 3468,
+    "pose": "画面左下角背影",
+    "fx": "走廊横移，四周受门镜遮挡",
+    "art": "away.png"
+   }
+  ],
+  "updated": false,
+  "revision": "",
+  "revised": [],
+  "note": ""
+ },
+ {
+  "id": 96,
+  "chapter": "闪回",
+  "title": "喊话 · 残影",
+  "first": 3469,
+  "last": 3491,
+  "mid": 3480,
+  "samples": [
+   3469,
+   3471,
+   3473,
+   3475,
+   3477,
+   3479,
+   3480,
+   3482,
+   3485,
+   3486,
+   3489
+  ],
+  "poses": [
+   {
+    "first": 3469,
+    "last": 3470,
+    "pose": "空镜或图形",
+    "fx": "保留原镜长",
+    "art": ""
+   },
+   {
+    "first": 3471,
+    "last": 3471,
+    "pose": "左侧掩口",
+    "fx": "甩镜换位",
+    "art": "callPair.png"
+   },
+   {
+    "first": 3472,
+    "last": 3474,
+    "pose": "左侧掩口",
+    "fx": "固定原画",
+    "art": "callPair.png"
+   },
+   {
+    "first": 3475,
+    "last": 3475,
+    "pose": "右侧低语",
+    "fx": "甩镜换位",
+    "art": "callPair.png"
+   },
+   {
+    "first": 3476,
+    "last": 3478,
+    "pose": "右侧低语",
+    "fx": "固定原画",
+    "art": "callPair.png"
+   },
+   {
+    "first": 3479,
+    "last": 3479,
+    "pose": "右侧低语",
+    "fx": "甩镜换位",
+    "art": "callPair.png"
+   },
+   {
+    "first": 3480,
+    "last": 3480,
+    "pose": "手指近下巴",
+    "fx": "甩镜换位",
+    "art": "responsePair.png"
+   },
+   {
+    "first": 3481,
+    "last": 3484,
+    "pose": "手指近下巴",
+    "fx": "固定原画",
+    "art": "responsePair.png"
+   },
+   {
+    "first": 3485,
+    "last": 3485,
+    "pose": "合掌微笑",
+    "fx": "甩镜换位",
+    "art": "responsePair.png"
+   },
+   {
+    "first": 3486,
+    "last": 3487,
+    "pose": "合掌微笑",
+    "fx": "固定原画",
+    "art": "responsePair.png"
+   },
+   {
+    "first": 3488,
+    "last": 3491,
+    "pose": "合掌微笑",
+    "fx": "甩镜换位",
+    "art": "responsePair.png"
+   }
+  ],
+  "updated": false,
+  "revision": "",
+  "revised": [],
+  "note": ""
+ },
+ {
+  "id": 97,
+  "chapter": "闪回",
+  "title": "蹲身 · 起身",
+  "first": 3492,
+  "last": 3500,
+  "mid": 3496,
+  "samples": [
+   3492,
+   3494,
+   3496,
+   3498,
+   3499,
+   3500
+  ],
+  "poses": [
+   {
+    "first": 3492,
+    "last": 3497,
+    "pose": "俯拍蹲姿托脸",
+    "fx": "俯视 · 门镜弧面与脚下暗影",
+    "art": "huddle.png"
+   },
+   {
+    "first": 3498,
+    "last": 3498,
+    "pose": "俯身",
+    "fx": "俯视 · 门镜弧面与脚下暗影",
+    "art": "rising.png"
+   },
+   {
+    "first": 3499,
+    "last": 3499,
+    "pose": "起身二",
+    "fx": "俯视 · 门镜弧面与脚下暗影",
+    "art": "rising.png"
+   },
+   {
+    "first": 3500,
+    "last": 3500,
+    "pose": "起身四",
+    "fx": "俯视 · 门镜弧面与脚下暗影",
+    "art": "stand.png"
+   }
+  ],
+  "updated": false,
+  "revision": "",
+  "revised": [],
+  "note": ""
+ },
+ {
+  "id": 98,
+  "chapter": "闪回",
+  "title": "负片 · 伸手",
+  "first": 3501,
+  "last": 3510,
+  "mid": 3505,
+  "samples": [
+   3501,
+   3502,
+   3503,
+   3504,
+   3505,
+   3506,
+   3507,
+   3508,
+   3509,
+   3510
+  ],
+  "poses": [
+   {
+    "first": 3501,
+    "last": 3502,
+    "pose": "两手收至腰际",
+    "fx": "起身换姿 · 逐帧变色",
+    "art": "raise.png"
+   },
+   {
+    "first": 3503,
+    "last": 3504,
+    "pose": "抬肘",
+    "fx": "起身换姿 · 逐帧变色",
+    "art": "stand.png"
+   },
+   {
+    "first": 3505,
+    "last": 3506,
+    "pose": "举掌",
+    "fx": "起身换姿 · 逐帧变色",
+    "art": "press.png"
+   },
+   {
+    "first": 3507,
+    "last": 3508,
+    "pose": "张开双臂",
+    "fx": "起身换姿 · 逐帧变色",
+    "art": "wide.png"
+   },
+   {
+    "first": 3509,
+    "last": 3510,
+    "pose": "笑着贴近门镜",
+    "fx": "起身换姿 · 逐帧变色",
+    "art": "openArms.png"
+   }
+  ],
+  "updated": false,
+  "revision": "",
+  "revised": [],
+  "note": ""
+ },
+ {
+  "id": 99,
+  "chapter": "闪回",
+  "title": "彩色烟团",
+  "first": 3511,
+  "last": 3522,
+  "mid": 3516,
+  "samples": [
+   3511,
+   3512,
+   3513,
+   3514,
+   3515,
+   3516,
+   3517,
+   3518,
+   3519,
+   3520,
+   3521,
+   3522
+  ],
+  "poses": [
+   {
+    "first": 3511,
+    "last": 3522,
+    "pose": "A · 侧倾心瞳",
+    "fx": "回闪与烟团",
+    "art": "A_侧倾.png"
+   }
+  ],
+  "updated": true,
+  "revision": "心形瞳孔 · 侧倾",
+  "revised": [
+   3511,
+   3522
+  ],
+  "note": "烟团闪回短暂露出心瞳，接入下一镜的普通瞳孔。"
+ },
+ {
+  "id": 100,
+  "chapter": "闪回",
+  "title": "星瞳 · 信号撕裂",
+  "first": 3523,
+  "last": 3535,
+  "mid": 3529,
+  "samples": [
+   3523,
+   3524,
+   3525,
+   3526,
+   3527,
+   3528,
+   3529,
+   3530,
+   3531,
+   3532,
+   3533,
+   3534,
+   3535
+  ],
+  "poses": [
+   {
+    "first": 3523,
+    "last": 3533,
+    "pose": "普通瞳孔 · 02 · 持续开口",
+    "fx": "侧倾贴镜，前景独立运动",
+    "art": "侧倾02.png"
+   },
+   {
+    "first": 3534,
+    "last": 3535,
+    "pose": "暗场 · 01 · 抿嘴",
+    "fx": "信号失真，转入暗场",
+    "art": "侧倾01.png"
+   }
+  ],
+  "updated": true,
+  "revision": "普通瞳孔 · 持续开口",
+  "revised": [
+   3523,
+   3535
+  ],
+  "note": "普通红瞳保持开口，进入暗场后切回抿嘴。"
+ },
+ {
+  "id": 101,
+  "chapter": "闪回",
+  "title": "暗场星瞳 · 撕裂",
+  "first": 3536,
+  "last": 3540,
+  "mid": 3538,
+  "samples": [
+   3536,
+   3537,
+   3538,
+   3539,
+   3540
+  ],
+  "poses": [
+   {
+    "first": 3536,
+    "last": 3540,
+    "pose": "普通瞳孔 · 01 · 抿嘴",
+    "fx": "虹膜定格，前景独立运动",
+    "art": "侧倾01.png"
+   }
+  ],
+  "updated": true,
+  "revision": "普通瞳孔 · 侧倾",
+  "revised": [
+   3536,
+   3540
+  ],
+  "note": "普通瞳孔沿用侧倾角度，保留这段闪回的剪辑节奏。"
+ },
+ {
+  "id": 102,
+  "chapter": "闪回",
+  "title": "敲门 · 回声",
+  "first": 3541,
+  "last": 3550,
+  "mid": 3545,
+  "samples": [
+   3541,
+   3545,
+   3550
+  ],
+  "poses": [
+   {
+    "first": 3541,
+    "last": 3550,
+    "pose": "回闪敲门",
+    "fx": "固定原画",
+    "art": "wait.png"
+   }
+  ],
+  "updated": false,
+  "revision": "",
+  "revised": [],
+  "note": ""
+ },
+ {
+  "id": 103,
+  "chapter": "闪回",
+  "title": "楼道 · 快摇",
+  "first": 3551,
+  "last": 3578,
+  "mid": 3564,
+  "samples": [
+   3551,
+   3555,
+   3560,
+   3561,
+   3563,
+   3564,
+   3567,
+   3568,
+   3571,
+   3574,
+   3578
+  ],
+  "poses": [
+   {
+    "first": 3551,
+    "last": 3560,
+    "pose": "走廊远端背影",
+    "fx": "走廊横移，四周受门镜遮挡",
+    "art": "away.png"
+   },
+   {
+    "first": 3561,
+    "last": 3565,
+    "pose": "空镜或图形",
+    "fx": "走廊横移，四周受门镜遮挡",
+    "art": ""
+   },
+   {
+    "first": 3566,
+    "last": 3570,
+    "pose": "侧身窥视",
+    "fx": "走廊横移，四周受门镜遮挡",
+    "art": "passing.png"
+   },
+   {
+    "first": 3571,
+    "last": 3578,
+    "pose": "空镜或图形",
+    "fx": "走廊横移，四周受门镜遮挡",
+    "art": ""
+   }
+  ],
+  "updated": false,
+  "revision": "",
+  "revised": [],
+  "note": ""
+ },
+ {
+  "id": 104,
+  "chapter": "闪回",
+  "title": "心口 · 回声",
+  "first": 3579,
+  "last": 3584,
+  "mid": 3581,
+  "samples": [
+   3579,
+   3581,
+   3583
+  ],
+  "poses": [
+   {
+    "first": 3579,
+    "last": 3584,
+    "pose": "双手回收到心口",
+    "fx": "双手贴在心口，小心形从指缝散开",
+    "art": "clasp.png"
+   }
+  ],
+  "updated": false,
+  "revision": "",
+  "revised": [],
+  "note": ""
+ },
+ {
+  "id": 105,
+  "chapter": "闪回",
+  "title": "喊话 · 错位",
+  "first": 3585,
+  "last": 3596,
+  "mid": 3590,
+  "samples": [
+   3586,
+   3589,
+   3590,
+   3592,
+   3595
+  ],
+  "poses": [
+   {
+    "first": 3585,
+    "last": 3587,
+    "pose": "左侧掩口",
+    "fx": "固定原画",
+    "art": "callPair.png"
+   },
+   {
+    "first": 3588,
+    "last": 3590,
+    "pose": "右侧低语",
+    "fx": "固定原画",
+    "art": "callPair.png"
+   },
+   {
+    "first": 3591,
+    "last": 3593,
+    "pose": "手指近下巴",
+    "fx": "固定原画",
+    "art": "responsePair.png"
+   },
+   {
+    "first": 3594,
+    "last": 3596,
+    "pose": "合掌微笑",
+    "fx": "固定原画",
+    "art": "responsePair.png"
+   }
+  ],
+  "updated": false,
+  "revision": "",
+  "revised": [],
+  "note": ""
+ },
+ {
+  "id": 106,
+  "chapter": "闪回",
+  "title": "暗场星瞳 · 坏行",
+  "first": 3597,
+  "last": 3603,
+  "mid": 3600,
+  "samples": [
+   3597,
+   3598,
+   3599,
+   3600,
+   3601,
+   3602,
+   3603
+  ],
+  "poses": [
+   {
+    "first": 3597,
+    "last": 3601,
+    "pose": "普通瞳孔 · 01 · 抿嘴",
+    "fx": "虹膜定格，前景独立运动",
+    "art": "侧倾01.png"
+   },
+   {
+    "first": 3602,
+    "last": 3603,
+    "pose": "普通瞳孔 · 01 · 抿嘴",
+    "fx": "虹膜局部倒转 · 信号干扰",
+    "art": "侧倾01.png"
+   }
+  ],
+  "updated": true,
+  "revision": "普通瞳孔 · 侧倾",
+  "revised": [
+   3597,
+   3603
+  ],
+  "note": "普通瞳孔沿用侧倾角度，保留这段闪回的剪辑节奏。"
+ },
+ {
+  "id": 107,
+  "chapter": "闪回",
+  "title": "侧面 · 笑",
+  "first": 3604,
+  "last": 3613,
+  "mid": 3608,
+  "samples": [
+   3604,
+   3608
+  ],
+  "poses": [
+   {
+    "first": 3604,
+    "last": 3613,
+    "pose": "侧身大笑",
+    "fx": "固定原画",
+    "art": "reachLaugh.png"
+   }
+  ],
+  "updated": false,
+  "revision": "",
+  "revised": [],
+  "note": ""
+ },
+ {
+  "id": 108,
+  "chapter": "闪回",
+  "title": "手机 · 旋字",
+  "first": 3614,
+  "last": 3622,
+  "mid": 3618,
+  "samples": [
+   3614,
+   3616,
+   3617,
+   3618,
+   3622
+  ],
+  "poses": [
+   {
+    "first": 3614,
+    "last": 3622,
+    "pose": "颌下举手机 · 心瞳",
+    "fx": "固定原画",
+    "art": "phoneB.png"
+   }
+  ],
+  "updated": false,
+  "revision": "",
+  "revised": [],
+  "note": ""
+ },
+ {
+  "id": 109,
+  "chapter": "闪回",
+  "title": "切黑",
+  "first": 3623,
+  "last": 3624,
+  "mid": 3623,
+  "samples": [
+   3623
+  ],
+  "poses": [
+   {
+    "first": 3623,
+    "last": 3624,
+    "pose": "空镜或图形",
+    "fx": "保留原镜长",
+    "art": ""
+   }
+  ],
+  "updated": false,
+  "revision": "",
+  "revised": [],
+  "note": ""
+ },
+ {
+  "id": 110,
+  "chapter": "闪回",
+  "title": "侧身",
+  "first": 3625,
+  "last": 3629,
+  "mid": 3627,
+  "samples": [
+   3627
+  ],
+  "poses": [
+   {
+    "first": 3625,
+    "last": 3629,
+    "pose": "回头 · 侧身",
+    "fx": "固定原画",
+    "art": "cuePair.png"
+   }
+  ],
+  "updated": false,
+  "revision": "",
+  "revised": [],
+  "note": ""
+ },
+ {
+  "id": 111,
+  "chapter": "闪回",
+  "title": "切黑",
+  "first": 3630,
+  "last": 3631,
+  "mid": 3630,
+  "samples": [
+   3630
+  ],
+  "poses": [
+   {
+    "first": 3630,
+    "last": 3631,
+    "pose": "空镜或图形",
+    "fx": "保留原镜长",
+    "art": ""
+   }
+  ],
+  "updated": false,
+  "revision": "",
+  "revised": [],
+  "note": ""
+ },
+ {
+  "id": 112,
+  "chapter": "闪回",
+  "title": "转身",
+  "first": 3632,
+  "last": 3637,
+  "mid": 3634,
+  "samples": [
+   3634
+  ],
+  "poses": [
+   {
+    "first": 3632,
+    "last": 3637,
+    "pose": "回头 · 转肩",
+    "fx": "固定原画",
+    "art": "turnC.png"
+   }
+  ],
+  "updated": false,
+  "revision": "",
+  "revised": [],
+  "note": ""
+ },
+ {
+  "id": 113,
+  "chapter": "闪回",
+  "title": "切黑",
+  "first": 3638,
+  "last": 3639,
+  "mid": 3638,
+  "samples": [
+   3638
+  ],
+  "poses": [
+   {
+    "first": 3638,
+    "last": 3639,
+    "pose": "空镜或图形",
+    "fx": "保留原镜长",
+    "art": ""
+   }
+  ],
+  "updated": false,
+  "revision": "",
+  "revised": [],
+  "note": ""
+ },
+ {
+  "id": 114,
+  "chapter": "闪回",
+  "title": "歪头",
+  "first": 3640,
+  "last": 3647,
+  "mid": 3643,
+  "samples": [
+   3643
+  ],
+  "poses": [
+   {
+    "first": 3640,
+    "last": 3647,
+    "pose": "回头 · 歪头靠近",
+    "fx": "固定原画",
+    "art": "turnD.png"
+   }
+  ],
+  "updated": false,
+  "revision": "",
+  "revised": [],
+  "note": ""
+ },
+ {
+  "id": 115,
+  "chapter": "闪回",
+  "title": "切黑",
+  "first": 3648,
+  "last": 3649,
+  "mid": 3648,
+  "samples": [
+   3648
+  ],
+  "poses": [
+   {
+    "first": 3648,
+    "last": 3649,
+    "pose": "空镜或图形",
+    "fx": "保留原镜长",
+    "art": ""
+   }
+  ],
+  "updated": false,
+  "revision": "",
+  "revised": [],
+  "note": ""
+ },
+ {
+  "id": 116,
+  "chapter": "闪回",
+  "title": "星瞳 · 水花",
+  "first": 3650,
+  "last": 3659,
+  "mid": 3654,
+  "samples": [
+   3650,
+   3651,
+   3652,
+   3653,
+   3654,
+   3655,
+   3656,
+   3657,
+   3658,
+   3659
+  ],
+  "poses": [
+   {
+    "first": 3650,
+    "last": 3659,
+    "pose": "普通瞳孔 · 02 · 持续开口",
+    "fx": "侧倾贴镜，前景独立运动",
+    "art": "侧倾02.png"
+   }
+  ],
+  "updated": true,
+  "revision": "普通瞳孔 · 持续开口",
+  "revised": [
+   3650,
+   3659
+  ],
+  "note": "普通红瞳沿用侧倾 02 的开口表情，全段保持同一口型。"
+ },
+ {
+  "id": 117,
+  "chapter": "闪回",
+  "title": "断拍",
+  "first": 3660,
+  "last": 3663,
+  "mid": 3661,
+  "samples": [
+   3661
+  ],
+  "poses": [
+   {
+    "first": 3660,
+    "last": 3663,
+    "pose": "空镜或图形",
+    "fx": "保留原镜长",
+    "art": ""
+   }
+  ],
+  "updated": false,
+  "revision": "",
+  "revised": [],
+  "note": ""
+ },
+ {
+  "id": 118,
+  "chapter": "闪回",
+  "title": "噤声 · 再现",
+  "first": 3664,
+  "last": 3682,
+  "mid": 3673,
+  "samples": [
+   3672,
+   3673,
+   3678,
+   3680,
+   3682
+  ],
+  "poses": [
+   {
+    "first": 3664,
+    "last": 3682,
+    "pose": "食指示意安静",
+    "fx": "噤声 · 波纹穿过肩背",
+    "art": "quiet.png"
+   }
+  ],
+  "updated": false,
+  "revision": "",
+  "revised": [],
+  "note": ""
+ },
+ {
+  "id": 119,
+  "chapter": "闪回",
+  "title": "断拍",
+  "first": 3683,
+  "last": 3686,
+  "mid": 3684,
+  "samples": [
+   3684
+  ],
+  "poses": [
+   {
+    "first": 3683,
+    "last": 3686,
+    "pose": "空镜或图形",
+    "fx": "保留原镜长",
+    "art": ""
+   }
+  ],
+  "updated": false,
+  "revision": "",
+  "revised": [],
+  "note": ""
+ },
+ {
+  "id": 120,
+  "chapter": "闪回",
+  "title": "花束 · 回忆",
+  "first": 3687,
+  "last": 3706,
+  "mid": 3696,
+  "samples": [
+   3687,
+   3696,
+   3706
+  ],
+  "poses": [
+   {
+    "first": 3687,
+    "last": 3706,
+    "pose": "头纱与捧花",
+    "fx": "花瓣与卡片分层",
+    "art": "veil.png"
+   }
+  ],
+  "updated": false,
+  "revision": "",
+  "revised": [],
+  "note": ""
+ },
+ {
+  "id": 121,
+  "chapter": "闪回",
+  "title": "断拍",
+  "first": 3707,
+  "last": 3710,
+  "mid": 3708,
+  "samples": [
+   3708
+  ],
+  "poses": [
+   {
+    "first": 3707,
+    "last": 3710,
+    "pose": "空镜或图形",
+    "fx": "保留原镜长",
+    "art": ""
+   }
+  ],
+  "updated": false,
+  "revision": "",
+  "revised": [],
+  "note": ""
+ },
+ {
+  "id": 122,
+  "chapter": "闪回",
+  "title": "敲门 · 回忆",
+  "first": 3711,
+  "last": 3729,
+  "mid": 3720,
+  "samples": [
+   3711,
+   3715,
+   3720,
+   3725,
+   3729
+  ],
+  "poses": [
+   {
+    "first": 3711,
+    "last": 3729,
+    "pose": "屈指握拳敲门",
+    "fx": "敲门动作闪回",
+    "art": "knock.png"
+   }
+  ],
+  "updated": true,
+  "revision": "敲门",
+  "revised": [
+   3711,
+   3729
+  ],
+  "note": "与第 011 镜的敲门动作呼应。"
+ },
+ {
+  "id": 123,
+  "chapter": "闪回",
+  "title": "断拍",
+  "first": 3730,
+  "last": 3733,
+  "mid": 3731,
+  "samples": [
+   3731
+  ],
+  "poses": [
+   {
+    "first": 3730,
+    "last": 3733,
+    "pose": "空镜或图形",
+    "fx": "保留原镜长",
+    "art": ""
+   }
+  ],
+  "updated": false,
+  "revision": "",
+  "revised": [],
+  "note": ""
+ },
+ {
+  "id": 124,
+  "chapter": "闪回",
+  "title": "抱臂 · 巨字",
+  "first": 3734,
+  "last": 3750,
+  "mid": 3742,
+  "samples": [
+   3742
+  ],
+  "poses": [
+   {
+    "first": 3734,
+    "last": 3750,
+    "pose": "正面抱臂",
+    "fx": "固定原画",
+    "art": "teasePair.png"
+   }
+  ],
+  "updated": false,
+  "revision": "",
+  "revised": [],
+  "note": ""
+ },
+ {
+  "id": 125,
+  "chapter": "闪回",
+  "title": "断拍",
+  "first": 3751,
+  "last": 3754,
+  "mid": 3752,
+  "samples": [
+   3752
+  ],
+  "poses": [
+   {
+    "first": 3751,
+    "last": 3754,
+    "pose": "空镜或图形",
+    "fx": "保留原镜长",
+    "art": ""
+   }
+  ],
+  "updated": false,
+  "revision": "",
+  "revised": [],
+  "note": ""
+ },
+ {
+  "id": 126,
+  "chapter": "闪回",
+  "title": "暗场星瞳 · 失真",
+  "first": 3755,
+  "last": 3773,
+  "mid": 3764,
+  "samples": [
+   3755,
+   3756,
+   3757,
+   3758,
+   3759,
+   3760,
+   3761,
+   3762,
+   3763,
+   3764,
+   3765,
+   3766,
+   3767,
+   3768,
+   3769,
+   3770,
+   3771,
+   3772,
+   3773
+  ],
+  "poses": [
+   {
+    "first": 3755,
+    "last": 3773,
+    "pose": "普通瞳孔 · 01 · 抿嘴",
+    "fx": "虹膜定格，前景独立运动",
+    "art": "侧倾01.png"
+   }
+  ],
+  "updated": true,
+  "revision": "普通瞳孔 · 侧倾",
+  "revised": [
+   3755,
+   3773
+  ],
+  "note": "普通瞳孔沿用侧倾角度，保留这段闪回的剪辑节奏。"
+ },
+ {
+  "id": 127,
+  "chapter": "闪回",
+  "title": "心形瞳孔 · 溶化",
+  "first": 3774,
+  "last": 3781,
+  "mid": 3777,
+  "samples": [
+   3774,
+   3775,
+   3776,
+   3777,
+   3778,
+   3779,
+   3780,
+   3781
+  ],
+  "poses": [
+   {
+    "first": 3774,
+    "last": 3781,
+    "pose": "A · 侧倾心瞳",
+    "fx": "心瞳溶化与彩带",
+    "art": "A_侧倾.png"
+   }
+  ],
+  "updated": true,
+  "revision": "心形瞳孔 · 侧倾",
+  "revised": [
+   3774,
+   3781
+  ],
+  "note": "短暂切回心形瞳孔，随后转入普通瞳孔的杂波回放。"
+ },
+ {
+  "id": 128,
+  "chapter": "闪回",
+  "title": "星瞳 · 杂波",
+  "first": 3782,
+  "last": 3788,
+  "mid": 3785,
+  "samples": [
+   3782,
+   3783,
+   3784,
+   3785,
+   3786,
+   3787,
+   3788
+  ],
+  "poses": [
+   {
+    "first": 3782,
+    "last": 3788,
+    "pose": "普通瞳孔 · 02 · 持续开口",
+    "fx": "侧倾贴镜，前景独立运动",
+    "art": "侧倾02.png"
+   }
+  ],
+  "updated": true,
+  "revision": "普通瞳孔 · 持续开口",
+  "revised": [
+   3782,
+   3788
+  ],
+  "note": "普通红瞳沿用侧倾 02 的开口表情，全段保持同一口型。"
+ },
+ {
+  "id": 129,
+  "chapter": "闪回",
+  "title": "暗场星瞳 · 定格",
+  "first": 3789,
+  "last": 3798,
+  "mid": 3793,
+  "samples": [
+   3789,
+   3790,
+   3791,
+   3792,
+   3793,
+   3794,
+   3795,
+   3796,
+   3797,
+   3798
+  ],
+  "poses": [
+   {
+    "first": 3789,
+    "last": 3798,
+    "pose": "普通瞳孔 · 01 · 抿嘴",
+    "fx": "虹膜定格，前景独立运动",
+    "art": "侧倾01.png"
+   }
+  ],
+  "updated": true,
+  "revision": "普通瞳孔 · 侧倾",
+  "revised": [
+   3789,
+   3798
+  ],
+  "note": "普通瞳孔沿用侧倾角度，保留这段闪回的剪辑节奏。"
+ },
+ {
+  "id": 130,
+  "chapter": "闪回",
+  "title": "俯身 · 闪回",
+  "first": 3799,
+  "last": 3817,
+  "mid": 3799,
+  "samples": [
+   3799,
+   3800,
+   3801,
+   3802,
+   3803,
+   3804,
+   3806,
+   3808,
+   3809,
+   3810,
+   3811,
+   3813,
+   3817
+  ],
+  "poses": [
+   {
+    "first": 3799,
+    "last": 3817,
+    "pose": "俯身靠近门镜",
+    "fx": "肩颈与脸同步靠近门镜",
+    "art": "leanIn.png"
+   }
+  ],
+  "updated": true,
+  "revision": "俯身推进",
+  "revised": [
+   3799,
+   3817
+  ],
+  "note": "重现第 057 镜的俯身姿势。可减速查看近眼和肩颈的位置。"
+ },
+ {
+  "id": 131,
+  "chapter": "闪回",
+  "title": "切黑",
+  "first": 3818,
+  "last": 3819,
+  "mid": 3818,
+  "samples": [
+   3818
+  ],
+  "poses": [
+   {
+    "first": 3818,
+    "last": 3819,
+    "pose": "空镜或图形",
+    "fx": "保留原镜长",
+    "art": ""
+   }
+  ],
+  "updated": false,
+  "revision": "",
+  "revised": [],
+  "note": ""
+ },
+ {
+  "id": 132,
+  "chapter": "失真",
+  "title": "彩环 · 重现",
+  "first": 3820,
+  "last": 3839,
+  "mid": 3829,
+  "samples": [
+   3822,
+   3827,
+   3829,
+   3832,
+   3837
+  ],
+  "poses": [
+   {
+    "first": 3820,
+    "last": 3824,
+    "pose": "左侧掩口",
+    "fx": "固定原画",
+    "art": "callPair.png"
+   },
+   {
+    "first": 3825,
+    "last": 3829,
+    "pose": "右侧低语",
+    "fx": "固定原画",
+    "art": "callPair.png"
+   },
+   {
+    "first": 3830,
+    "last": 3835,
+    "pose": "手指近下巴",
+    "fx": "固定原画",
+    "art": "responsePair.png"
+   },
+   {
+    "first": 3836,
+    "last": 3839,
+    "pose": "合掌微笑",
+    "fx": "固定原画",
+    "art": "responsePair.png"
+   }
+  ],
+  "updated": false,
+  "revision": "",
+  "revised": [],
+  "note": ""
+ },
+ {
+  "id": 133,
+  "chapter": "失真",
+  "title": "分身 · 重现",
+  "first": 3840,
+  "last": 3846,
+  "mid": 3843,
+  "samples": [
+   3840,
+   3843,
+   3846
+  ],
+  "poses": [
+   {
+    "first": 3840,
+    "last": 3846,
+    "pose": "四人同框 · 独立四轨",
+    "fx": "固定原画",
+    "art": ""
+   }
+  ],
+  "updated": false,
+  "revision": "",
+  "revised": [],
+  "note": ""
+ },
+ {
+  "id": 134,
+  "chapter": "失真",
+  "title": "楼道 · 起身",
+  "first": 3847,
+  "last": 3863,
+  "mid": 3855,
+  "samples": [
+   3847,
+   3851,
+   3855,
+   3859,
+   3863
+  ],
+  "poses": [
+   {
+    "first": 3847,
+    "last": 3855,
+    "pose": "画面左下角背影",
+    "fx": "走廊横移，四周受门镜遮挡",
+    "art": "away.png"
+   },
+   {
+    "first": 3856,
+    "last": 3863,
+    "pose": "空镜或图形",
+    "fx": "走廊横移，四周受门镜遮挡",
+    "art": ""
+   }
+  ],
+  "updated": false,
+  "revision": "",
+  "revised": [],
+  "note": ""
+ },
+ {
+  "id": 135,
+  "chapter": "失真",
+  "title": "心形瞳孔 · 错位",
+  "first": 3864,
+  "last": 3872,
+  "mid": 3868,
+  "samples": [
+   3864,
+   3865,
+   3866,
+   3867,
+   3868,
+   3869,
+   3870,
+   3871,
+   3872
+  ],
+  "poses": [
+   {
+    "first": 3864,
+    "last": 3871,
+    "pose": "A · 侧倾心瞳",
+    "fx": "错位回闪",
+    "art": "A_侧倾.png"
+   },
+   {
+    "first": 3872,
+    "last": 3872,
+    "pose": "张臂回闪",
+    "fx": "近景回闪 · 信号干扰",
+    "art": "openArms.png"
+   }
+  ],
+  "updated": true,
+  "revision": "心形瞳孔 · 侧倾",
+  "revised": [
+   3864,
+   3871
+  ],
+  "note": "第 3864 至 3871 帧使用心瞳原画，最后一帧保留原先的张臂回闪。"
+ },
+ {
+  "id": 136,
+  "chapter": "失真",
+  "title": "灼烧 · 液化",
+  "first": 3873,
+  "last": 3884,
+  "mid": 3878,
+  "samples": [
+   3873,
+   3874,
+   3875,
+   3876,
+   3877,
+   3878,
+   3879,
+   3880,
+   3881,
+   3882,
+   3883,
+   3884
+  ],
+  "poses": [
+   {
+    "first": 3873,
+    "last": 3875,
+    "pose": "笑着贴近门镜",
+    "fx": "信号干扰 · 回放",
+    "art": "openArms.png"
+   },
+   {
+    "first": 3876,
+    "last": 3877,
+    "pose": "举掌",
+    "fx": "信号干扰 · 回放",
+    "art": "press.png"
+   },
+   {
+    "first": 3878,
+    "last": 3879,
+    "pose": "抬肘",
+    "fx": "信号干扰 · 回放",
+    "art": "stand.png"
+   },
+   {
+    "first": 3880,
+    "last": 3881,
+    "pose": "两手收至腰际",
+    "fx": "信号干扰 · 回放",
+    "art": "raise.png"
+   },
+   {
+    "first": 3882,
+    "last": 3884,
+    "pose": "起身四",
+    "fx": "信号干扰 · 回放",
+    "art": "stand.png"
+   }
+  ],
+  "updated": false,
+  "revision": "",
+  "revised": [],
+  "note": ""
+ },
+ {
+  "id": 137,
+  "chapter": "失真",
+  "title": "门口 · 第一句",
+  "first": 3885,
+  "last": 3893,
+  "mid": 3889,
+  "samples": [
+   3885,
+   3886,
+   3889,
+   3893
+  ],
+  "poses": [
+   {
+    "first": 3885,
+    "last": 3893,
+    "pose": "门外握手机",
+    "fx": "固定原画",
+    "art": "door.png"
+   }
+  ],
+  "updated": false,
+  "revision": "",
+  "revised": [],
+  "note": ""
+ },
+ {
+  "id": 138,
+  "chapter": "失真",
+  "title": "耳语 · 闪回",
+  "first": 3894,
+  "last": 3897,
+  "mid": 3895,
+  "samples": [
+   3895
+  ],
+  "poses": [
+   {
+    "first": 3894,
+    "last": 3897,
+    "pose": "侧耳低语",
+    "fx": "固定原画",
+    "art": "whisper.png"
+   }
+  ],
+  "updated": false,
+  "revision": "",
+  "revised": [],
+  "note": ""
+ },
+ {
+  "id": 139,
+  "chapter": "失真",
+  "title": "断讯 · 细线",
+  "first": 3898,
+  "last": 3902,
+  "mid": 3900,
+  "samples": [
+   3900
+  ],
+  "poses": [
+   {
+    "first": 3898,
+    "last": 3902,
+    "pose": "空镜或图形",
+    "fx": "保留原镜长",
+    "art": ""
+   }
+  ],
+  "updated": false,
+  "revision": "",
+  "revised": [],
+  "note": ""
+ },
+ {
+  "id": 140,
+  "chapter": "失真",
+  "title": "门外 · 叠字",
+  "first": 3903,
+  "last": 3915,
+  "mid": 3909,
+  "samples": [
+   3909
+  ],
+  "poses": [
+   {
+    "first": 3903,
+    "last": 3915,
+    "pose": "侧身窥视",
+    "fx": "固定原画",
+    "art": "passing.png"
+   }
+  ],
+  "updated": false,
+  "revision": "",
+  "revised": [],
+  "note": ""
+ },
+ {
+  "id": 141,
+  "chapter": "失真",
+  "title": "蹲身 · 变色",
+  "first": 3916,
+  "last": 3932,
+  "mid": 3924,
+  "samples": [
+   3916,
+   3918,
+   3924,
+   3926,
+   3932
+  ],
+  "poses": [
+   {
+    "first": 3916,
+    "last": 3932,
+    "pose": "俯拍蹲姿托脸",
+    "fx": "俯视 · 门镜弧面与脚下暗影",
+    "art": "huddle.png"
+   }
+  ],
+  "updated": false,
+  "revision": "",
+  "revised": [],
+  "note": ""
+ },
+ {
+  "id": 142,
+  "chapter": "失真",
+  "title": "侧头 · 闪回",
+  "first": 3933,
+  "last": 3937,
+  "mid": 3935,
+  "samples": [
+   3935
+  ],
+  "poses": [
+   {
+    "first": 3933,
+    "last": 3937,
+    "pose": "歪头笑",
+    "fx": "固定原画",
+    "art": "teasePair.png"
+   }
+  ],
+  "updated": false,
+  "revision": "",
+  "revised": [],
+  "note": ""
+ },
+ {
+  "id": 143,
+  "chapter": "失真",
+  "title": "四格与九格",
+  "first": 3938,
+  "last": 3946,
+  "mid": 3942,
+  "samples": [
+   3938,
+   3940,
+   3942,
+   3944,
+   3945,
+   3946
+  ],
+  "poses": [
+   {
+    "first": 3938,
+    "last": 3942,
+    "pose": "格状回放",
+    "fx": "四格 · 水平翻转",
+    "art": ""
+   },
+   {
+    "first": 3943,
+    "last": 3946,
+    "pose": "格状回放",
+    "fx": "九格",
+    "art": ""
+   }
+  ],
+  "updated": false,
+  "revision": "",
+  "revised": [],
+  "note": ""
+ },
+ {
+  "id": 144,
+  "chapter": "失真",
+  "title": "液化 · 坠入",
+  "first": 3947,
+  "last": 3953,
+  "mid": 3950,
+  "samples": [
+   3947,
+   3948,
+   3949,
+   3950,
+   3951,
+   3952,
+   3953
+  ],
+  "poses": [
+   {
+    "first": 3947,
+    "last": 3949,
+    "pose": "格状回放",
+    "fx": "信号干扰 · 回放",
+    "art": ""
+   },
+   {
+    "first": 3950,
+    "last": 3953,
+    "pose": "正面 · 探身",
+    "fx": "液化过渡至第 145 镜",
+    "art": "leanIn.png"
+   }
+  ],
+  "updated": true,
+  "revision": "液化转正面",
+  "revised": [
+   3950,
+   3953
+  ],
+  "note": "前 3 帧保留格状回放。第 3950 至 3953 帧用液化效果转到正面，衔接第 145 镜。"
+ },
+ {
+  "id": 145,
+  "chapter": "失真",
+  "title": "虹膜 · 旋字",
+  "first": 3954,
+  "last": 3971,
+  "mid": 3962,
+  "samples": [
+   3954,
+   3960,
+   3961,
+   3962,
+   3971
+  ],
+  "poses": [
+   {
+    "first": 3954,
+    "last": 3971,
+    "pose": "探身 · 腰线固定",
+    "fx": "腰线固定，头部和上身分层靠近",
+    "art": "lookHead.png"
+   }
+  ],
+  "updated": false,
+  "revision": "",
+  "revised": [],
+  "note": ""
+ },
+ {
+  "id": 146,
+  "chapter": "失真",
+  "title": "门镜 · 旋字",
+  "first": 3972,
+  "last": 3982,
+  "mid": 3977,
+  "samples": [
+   3972,
+   3977,
+   3982
+  ],
+  "poses": [
+   {
+    "first": 3972,
+    "last": 3982,
+    "pose": "空镜或图形",
+    "fx": "保留原镜长",
+    "art": ""
+   }
+  ],
+  "updated": false,
+  "revision": "",
+  "revised": [],
+  "note": ""
+ },
+ {
+  "id": 147,
+  "chapter": "失真",
+  "title": "门镜 · 再次对焦",
+  "first": 3983,
+  "last": 3992,
+  "mid": 3987,
+  "samples": [
+   3983,
+   3987,
+   3992
+  ],
+  "poses": [
+   {
+    "first": 3983,
+    "last": 3992,
+    "pose": "空镜或图形",
+    "fx": "保留原镜长",
+    "art": ""
+   }
+  ],
+  "updated": false,
+  "revision": "",
+  "revised": [],
+  "note": ""
+ },
+ {
+  "id": 148,
+  "chapter": "失真",
+  "title": "暗场星瞳 · 侧字",
+  "first": 3993,
+  "last": 4001,
+  "mid": 3997,
+  "samples": [
+   3993,
+   3994,
+   3995,
+   3996,
+   3997,
+   3998,
+   3999,
+   4000,
+   4001
+  ],
+  "poses": [
+   {
+    "first": 3993,
+    "last": 4001,
+    "pose": "普通瞳孔 · 01 · 抿嘴",
+    "fx": "虹膜定格，前景独立运动",
+    "art": "侧倾01.png"
+   }
+  ],
+  "updated": true,
+  "revision": "普通瞳孔 · 侧倾",
+  "revised": [
+   3993,
+   4001
+  ],
+  "note": "普通瞳孔沿用侧倾角度，保留这段闪回的剪辑节奏。"
+ },
+ {
+  "id": 149,
+  "chapter": "失真",
+  "title": "背影 · 侧字",
+  "first": 4002,
+  "last": 4012,
+  "mid": 4007,
+  "samples": [
+   4007
+  ],
+  "poses": [
+   {
+    "first": 4002,
+    "last": 4012,
+    "pose": "背对镜头靠栏杆",
+    "fx": "固定原画",
+    "art": "away.png"
+   }
+  ],
+  "updated": false,
+  "revision": "",
+  "revised": [],
+  "note": ""
+ },
+ {
+  "id": 150,
+  "chapter": "失真",
+  "title": "分身 · 频闪",
+  "first": 4013,
+  "last": 4018,
+  "mid": 4015,
+  "samples": [
+   4015
+  ],
+  "poses": [
+   {
+    "first": 4013,
+    "last": 4018,
+    "pose": "四人同框 · 独立四轨",
+    "fx": "单张人物加信号干扰",
+    "art": ""
+   }
+  ],
+  "updated": false,
+  "revision": "",
+  "revised": [],
+  "note": ""
+ },
+ {
+  "id": 151,
+  "chapter": "换位",
+  "title": "换位 · 幻想",
+  "first": 4019,
+  "last": 4026,
+  "mid": 4022,
+  "samples": [
+   4019,
+   4022,
+   4025
+  ],
+  "poses": [
+   {
+    "first": 4019,
+    "last": 4020,
+    "pose": "右侧低语",
+    "fx": "固定原画",
+    "art": "callPair.png"
+   },
+   {
+    "first": 4021,
+    "last": 4023,
+    "pose": "手指近下巴",
+    "fx": "固定原画",
+    "art": "responsePair.png"
+   },
+   {
+    "first": 4024,
+    "last": 4026,
+    "pose": "合掌微笑",
+    "fx": "固定原画",
+    "art": "responsePair.png"
+   }
+  ],
+  "updated": false,
+  "revision": "",
+  "revised": [],
+  "note": ""
+ },
+ {
+  "id": 152,
+  "chapter": "换位",
+  "title": "换位 · 现实",
+  "first": 4027,
+  "last": 4038,
+  "mid": 4032,
+  "samples": [
+   4028,
+   4031,
+   4032,
+   4034,
+   4035,
+   4037
+  ],
+  "poses": [
+   {
+    "first": 4027,
+    "last": 4029,
+    "pose": "暗场左侧低语",
+    "fx": "固定原画",
+    "art": "callPair.png"
+   },
+   {
+    "first": 4030,
+    "last": 4032,
+    "pose": "暗场右侧低语",
+    "fx": "固定原画",
+    "art": "callPair.png"
+   },
+   {
+    "first": 4033,
+    "last": 4035,
+    "pose": "暗场手抵下巴",
+    "fx": "固定原画",
+    "art": "concern.png"
+   },
+   {
+    "first": 4036,
+    "last": 4038,
+    "pose": "暗场合掌",
+    "fx": "固定原画",
+    "art": "concern.png"
+   }
+  ],
+  "updated": false,
+  "revision": "",
+  "revised": [],
+  "note": ""
+ },
+ {
+  "id": 153,
+  "chapter": "换位",
+  "title": "笑 · 失焦",
+  "first": 4039,
+  "last": 4044,
+  "mid": 4041,
+  "samples": [
+   4041
+  ],
+  "poses": [
+   {
+    "first": 4039,
+    "last": 4044,
+    "pose": "侧身大笑",
+    "fx": "失焦 · 断讯",
+    "art": "reachLaugh.png"
+   }
+  ],
+  "updated": false,
+  "revision": "",
+  "revised": [],
+  "note": ""
+ },
+ {
+  "id": 154,
+  "chapter": "换位",
+  "title": "暗场星瞳 · 安静",
+  "first": 4045,
+  "last": 4054,
+  "mid": 4049,
+  "samples": [
+   4045,
+   4046,
+   4047,
+   4048,
+   4049,
+   4050,
+   4051,
+   4052,
+   4053,
+   4054
+  ],
+  "poses": [
+   {
+    "first": 4045,
+    "last": 4054,
+    "pose": "普通瞳孔 · 01 · 抿嘴",
+    "fx": "虹膜定格，前景独立运动",
+    "art": "侧倾01.png"
+   }
+  ],
+  "updated": true,
+  "revision": "普通瞳孔 · 侧倾",
+  "revised": [
+   4045,
+   4054
+  ],
+  "note": "普通瞳孔沿用侧倾角度，保留这段闪回的剪辑节奏。"
+ },
+ {
+  "id": 155,
+  "chapter": "换位",
+  "title": "彩色坏行",
+  "first": 4055,
+  "last": 4063,
+  "mid": 4059,
+  "samples": [
+   4055,
+   4056,
+   4057,
+   4058,
+   4059,
+   4060,
+   4061,
+   4062,
+   4063
+  ],
+  "poses": [
+   {
+    "first": 4055,
+    "last": 4063,
+    "pose": "A · 侧倾心瞳",
+    "fx": "彩色坏行与信号干扰",
+    "art": "A_侧倾.png"
+   }
+  ],
+  "updated": true,
+  "revision": "心形瞳孔 · 侧倾",
+  "revised": [
+   4055,
+   4063
+  ],
+  "note": "在彩色坏行和画面分裂中保留侧倾心瞳。"
+ },
+ {
+  "id": 156,
+  "chapter": "换位",
+  "title": "楼道 · 最后横摇",
+  "first": 4064,
+  "last": 4075,
+  "mid": 4069,
+  "samples": [
+   4064,
+   4065,
+   4069,
+   4071,
+   4075
+  ],
+  "poses": [
+   {
+    "first": 4064,
+    "last": 4067,
+    "pose": "空镜或图形",
+    "fx": "走廊横移，四周受门镜遮挡",
+    "art": ""
+   },
+   {
+    "first": 4068,
+    "last": 4075,
+    "pose": "走廊远端背影",
+    "fx": "走廊横移，四周受门镜遮挡",
+    "art": "away.png"
+   }
+  ],
+  "updated": false,
+  "revision": "",
+  "revised": [],
+  "note": ""
+ },
+ {
+  "id": 157,
+  "chapter": "换位",
+  "title": "中断",
+  "first": 4076,
+  "last": 4082,
+  "mid": 4079,
+  "samples": [
+   4079
+  ],
+  "poses": [
+   {
+    "first": 4076,
+    "last": 4082,
+    "pose": "空镜或图形",
+    "fx": "保留原镜长",
+    "art": ""
+   }
+  ],
+  "updated": false,
+  "revision": "",
+  "revised": [],
+  "note": ""
+ },
+ {
+  "id": 158,
+  "chapter": "换位",
+  "title": "杂波 · 回放",
+  "first": 4083,
+  "last": 4087,
+  "mid": 4085,
+  "samples": [
+   4083,
+   4084,
+   4085,
+   4086,
+   4087
+  ],
+  "poses": [
+   {
+    "first": 4083,
+    "last": 4087,
+    "pose": "双手回收到心口",
+    "fx": "信号干扰 · 回放",
+    "art": "clasp.png"
+   }
+  ],
+  "updated": false,
+  "revision": "",
+  "revised": [],
+  "note": ""
+ },
+ {
+  "id": 159,
+  "chapter": "换位",
+  "title": "门外 · 探身",
+  "first": 4088,
+  "last": 4099,
+  "mid": 4093,
+  "samples": [
+   4089,
+   4093,
+   4095
+  ],
+  "poses": [
+   {
+    "first": 4088,
+    "last": 4091,
+    "pose": "侧身窥视",
+    "fx": "单张人物加信号干扰",
+    "art": "passing.png"
+   },
+   {
+    "first": 4092,
+    "last": 4099,
+    "pose": "门边举手机",
+    "fx": "单张人物加信号干扰",
+    "art": "passing.png"
+   }
+  ],
+  "updated": false,
+  "revision": "",
+  "revised": [],
+  "note": ""
+ },
+ {
+  "id": 160,
+  "chapter": "换位",
+  "title": "门外 · 扫描",
+  "first": 4100,
+  "last": 4109,
+  "mid": 4104,
+  "samples": [
+   4100,
+   4101,
+   4102,
+   4104,
+   4105,
+   4108
+  ],
+  "poses": [
+   {
+    "first": 4100,
+    "last": 4103,
+    "pose": "右侧低语",
+    "fx": "幻觉残影 · 错行",
+    "art": "callPair.png"
+   },
+   {
+    "first": 4104,
+    "last": 4106,
+    "pose": "暗场左侧低语",
+    "fx": "固定原画",
+    "art": "callPair.png"
+   },
+   {
+    "first": 4107,
+    "last": 4109,
+    "pose": "暗场合掌",
+    "fx": "固定原画",
+    "art": "concern.png"
+   }
+  ],
+  "updated": false,
+  "revision": "",
+  "revised": [],
+  "note": ""
+ },
+ {
+  "id": 161,
+  "chapter": "换位",
+  "title": "信号 · 文字瀑布",
+  "first": 4110,
+  "last": 4125,
+  "mid": 4117,
+  "samples": [
+   4110,
+   4111,
+   4112,
+   4113,
+   4114,
+   4115,
+   4116,
+   4117,
+   4118,
+   4119,
+   4120,
+   4121,
+   4122,
+   4123,
+   4124,
+   4125
+  ],
+  "poses": [
+   {
+    "first": 4110,
+    "last": 4112,
+    "pose": "手指近下巴",
+    "fx": "画面错位与倒转",
+    "art": "responsePair.png"
+   },
+   {
+    "first": 4113,
+    "last": 4116,
+    "pose": "合掌微笑",
+    "fx": "画面错位与倒转",
+    "art": "responsePair.png"
+   },
+   {
+    "first": 4117,
+    "last": 4125,
+    "pose": "敲门前停顿",
+    "fx": "单张人物加信号干扰",
+    "art": "wait.png"
+   }
+  ],
+  "updated": false,
+  "revision": "",
+  "revised": [],
+  "note": ""
+ },
+ {
+  "id": 162,
+  "chapter": "开门",
+  "title": "门前 · 无言",
+  "first": 4126,
+  "last": 4150,
+  "mid": 4138,
+  "samples": [
+   4126,
+   4138,
+   4150
+  ],
+  "poses": [
+   {
+    "first": 4126,
+    "last": 4150,
+    "pose": "门外握手机",
+    "fx": "固定原画",
+    "art": "door.png"
+   }
+  ],
+  "updated": false,
+  "revision": "",
+  "revised": [],
+  "note": ""
+ },
+ {
+  "id": 163,
+  "chapter": "开门",
+  "title": "推开门 · 光",
+  "first": 4151,
+  "last": 4180,
+  "mid": 4165,
+  "samples": [
+   4151,
+   4152,
+   4153,
+   4155,
+   4156,
+   4157,
+   4159,
+   4161,
+   4162,
+   4163,
+   4165,
+   4166,
+   4168,
+   4171,
+   4174,
+   4180
+  ],
+  "poses": [
+   {
+    "first": 4151,
+    "last": 4180,
+    "pose": "门外握手机",
+    "fx": "光圈向右滑，人物留在原位",
+    "art": "door.png"
+   }
+  ],
+  "updated": false,
+  "revision": "",
+  "revised": [],
+  "note": ""
+ },
+ {
+  "id": 164,
+  "chapter": "开门",
+  "title": "强光",
+  "first": 4181,
+  "last": 4192,
+  "mid": 4186,
+  "samples": [
+   4186
+  ],
+  "poses": [
+   {
+    "first": 4181,
+    "last": 4192,
+    "pose": "空镜或图形",
+    "fx": "保留原镜长",
+    "art": ""
+   }
+  ],
+  "updated": false,
+  "revision": "",
+  "revised": [],
+  "note": ""
+ },
+ {
+  "id": 165,
+  "chapter": "开门",
+  "title": "门开 · 正面",
+  "first": 4193,
+  "last": 4235,
+  "mid": 4214,
+  "samples": [
+   4193,
+   4196,
+   4199,
+   4201,
+   4209,
+   4214,
+   4218,
+   4222,
+   4226,
+   4235
+  ],
+  "poses": [
+   {
+    "first": 4193,
+    "last": 4235,
+    "pose": "门开后双手拿手机",
+    "fx": "白场散去，镜框边缘移动",
+    "art": "out.png"
+   }
+  ],
+  "updated": false,
+  "revision": "",
+  "revised": [],
+  "note": ""
+ },
+ {
+  "id": 166,
+  "chapter": "开门",
+  "title": "停顿",
+  "first": 4236,
+  "last": 4244,
+  "mid": 4240,
+  "samples": [
+   4240
+  ],
+  "poses": [
+   {
+    "first": 4236,
+    "last": 4244,
+    "pose": "空镜或图形",
+    "fx": "保留原镜长",
+    "art": ""
+   }
+  ],
+  "updated": false,
+  "revision": "",
+  "revised": [],
+  "note": ""
+ },
+ {
+  "id": 167,
+  "chapter": "尾标",
+  "title": "原作尾标 · 跳入",
+  "first": 4245,
+  "last": 4270,
+  "mid": 4257,
+  "samples": [
+   4257
+  ],
+  "poses": [
+   {
+    "first": 4245,
+    "last": 4270,
+    "pose": "空镜或图形",
+    "fx": "保留原镜长",
+    "art": ""
+   }
+  ],
+  "updated": false,
+  "revision": "",
+  "revised": [],
+  "note": ""
+ },
+ {
+  "id": 168,
+  "chapter": "尾标",
+  "title": "原作尾标 · 落定",
+  "first": 4271,
+  "last": 4324,
+  "mid": 4297,
+  "samples": [
+   4297
+  ],
+  "poses": [
+   {
+    "first": 4271,
+    "last": 4324,
+    "pose": "空镜或图形",
+    "fx": "保留原镜长",
+    "art": ""
+   }
+  ],
+  "updated": false,
+  "revision": "",
+  "revised": [],
+  "note": ""
+ },
+ {
+  "id": 169,
+  "chapter": "尾标",
+  "title": "尾黑",
+  "first": 4325,
+  "last": 4352,
+  "mid": 4338,
+  "samples": [
+   4338
+  ],
+  "poses": [
+   {
+    "first": 4325,
+    "last": 4352,
+    "pose": "空镜或图形",
+    "fx": "保留原镜长",
+    "art": ""
+   }
+  ],
+  "updated": false,
+  "revision": "",
+  "revised": [],
+  "note": ""
+ }
+]

@@ -1,0 +1,14 @@
+{
+  "original_vs_left": {
+    "count": 4352,
+    "mean_mae": 0.1318,
+    "max_mae": 0.4396,
+    "worst_frame": 3774
+  },
+  "new_vs_right": {
+    "count": 4352,
+    "mean_mae": 0.1376,
+    "max_mae": 0.4299,
+    "worst_frame": 3774
+  }
+}
